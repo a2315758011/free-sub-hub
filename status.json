@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:47:37Z",
+ "updated_at": "2026-12-26T08:00:19Z",
  "sources": [
   {
    "name": "mahdibland/V2RayAggregator",
@@ -47,87 +47,87 @@
  "total_parsed": 4858,
  "duplicates_removed": 1001,
  "merged": 3857,
- "alive": 32,
+ "alive": 466,
  "top": [
   {
-   "name": "🇷🇺RU_1|1.4MB/s",
-   "delay_ms": 500
+   "name": "🇺🇸US-185.230.230.18-0164",
+   "delay_ms": 14
   },
   {
-   "name": "美国5|@ripaojiedian",
-   "delay_ms": 538
+   "name": "🇺🇸US-45.86.51.18-0169",
+   "delay_ms": 15
   },
   {
-   "name": "🇧🇷BR-151.244.213.27-0485",
-   "delay_ms": 647
+   "name": "🇺🇸US-216.106.176.112-2046",
+   "delay_ms": 16
   },
   {
-   "name": "🇬🇧 英国 | GBR #2",
-   "delay_ms": 652
+   "name": "🇺🇸US-193.151.163.18-0168",
+   "delay_ms": 25
   },
   {
-   "name": "🇧🇷BR-151.244.213.54-0638",
-   "delay_ms": 666
+   "name": "🇺🇸US-185.155.103.9-0191",
+   "delay_ms": 25
   },
   {
-   "name": "🇱🇻 拉脱维亚 | LVA 2",
-   "delay_ms": 727
+   "name": "🇺🇸US-185.155.103.209-0144",
+   "delay_ms": 25
   },
   {
-   "name": "🇪🇪 爱沙尼亚 | EST 2",
-   "delay_ms": 898
+   "name": "🇺🇸US-38.99.82.25-0604",
+   "delay_ms": 27
   },
   {
-   "name": "ProxyPool | 🇧🇷 巴西 | BRA 7",
-   "delay_ms": 926
+   "name": "🇺🇸US-188.208.48.9-0190",
+   "delay_ms": 28
   },
   {
-   "name": "🇧🇷 巴西 | BRA 2",
-   "delay_ms": 927
+   "name": "🇺🇸US-198.98.53.130-6158",
+   "delay_ms": 31
   },
   {
-   "name": "🇩🇪 德国 | DEU 20",
-   "delay_ms": 964
+   "name": "🇺🇸US-142.202.48.118-2045",
+   "delay_ms": 34
   },
   {
-   "name": "🇧🇷 巴西 | BRA 7",
-   "delay_ms": 983
+   "name": "🇺🇸US-15.204.247.206-6128",
+   "delay_ms": 39
   },
   {
-   "name": "JP_speednode_0047",
-   "delay_ms": 989
+   "name": "🇺🇸US-62.169.132.209-0171",
+   "delay_ms": 40
   },
   {
-   "name": "🇩🇪 德国 | DEU 6",
-   "delay_ms": 1014
+   "name": "🇨🇦CA-51.222.12.127-0494",
+   "delay_ms": 42
   },
   {
-   "name": "🇮🇹 意大利 | ITA",
-   "delay_ms": 1064
+   "name": "🇺🇸US-40.27.216.81-6138",
+   "delay_ms": 47
   },
   {
-   "name": "🇩🇪 德国 | DEU 5",
-   "delay_ms": 1080
+   "name": "🇺🇸US-62.169.132.9-0206",
+   "delay_ms": 49
   },
   {
-   "name": "🇩🇪 德国 | DEU 7",
-   "delay_ms": 1084
+   "name": "🇺🇸US-40.27.216.54-0166",
+   "delay_ms": 49
   },
   {
-   "name": "🇪🇪 爱沙尼亚 | EST",
-   "delay_ms": 1131
+   "name": "🇨🇦CA-178.93.212.99-0181",
+   "delay_ms": 50
   },
   {
-   "name": "🇧🇷 巴西 | BRA 9",
-   "delay_ms": 1432
+   "name": "🇨🇦CA-178.93.212.126-0167",
+   "delay_ms": 50
   },
   {
-   "name": "🇧🇷 巴西 | BRA 5",
-   "delay_ms": 1432
+   "name": "🇺🇸US-176.116.32.9-0212",
+   "delay_ms": 51
   },
   {
-   "name": "🇧🇷BR-151.244.213.45-0838",
-   "delay_ms": 1452
+   "name": "🇨🇦CA-178.93.212.162-0161",
+   "delay_ms": 51
   }
  ]
 }
