@@ -1,0 +1,57 @@
+name: Update subscriptions
+
+on:
+  schedule:
+    - cron: "35 1-23/3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml requests
+
+      - name: Download mihomo
+        run: |
+          TAG=$(curl -sIL -o /dev/null -w '%{url_effective}' https://github.com/MetaCubeX/mihomo/releases/latest | sed 's|.*/tag/||')
+          echo "mihomo tag: $TAG"
+          curl -sL -o mihomo.gz "https://github.com/MetaCubeX/mihomo/releases/download/${TAG}/mihomo-linux-amd64-${TAG}.gz"
+          gunzip mihomo.gz
+          chmod +x mihomo
+          sudo mv mihomo /usr/local/bin/mihomo
+          mihomo -v
+
+      - name: Run pipeline
+        env:
+          MIHOMO_BIN: /usr/local/bin/mihomo
+        run: python scripts/pipeline.py
+
+      - name: Publish to gh-pages
+        run: |
+          if [ ! -s publish/clash.yaml ]; then
+            echo "没有存活节点，跳过发布（保留上次有效订阅）"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git fetch origin gh-pages 2>/dev/null; then
+            git checkout -B gh-pages origin/gh-pages
+            git rm -rf .
+          else
+            git checkout --orphan gh-pages
+            git rm -rf .
+          fi
+          cp publish/* .
+          git add -A
+          git commit -m "更新订阅 $(date -u '+%Y-%m-%d %H:%M UTC')" || echo "内容无变化"
+          git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

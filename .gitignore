@@ -1,0 +1,4 @@
+.tmp/
+publish/
+__pycache__/
+*.pyc
