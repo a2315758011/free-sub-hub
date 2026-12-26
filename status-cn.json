@@ -1,88 +1,88 @@
 {
- "updated_at": "2026-12-26T23:39:21+08:00",
+ "updated_at": "2026-12-27T02:39:02+08:00",
  "network": "CN-Shanghai",
  "total": 466,
  "alive": 34,
  "top": [
   {
-   "name": "🇬🇧GB-82.153.62.145-0839",
-   "delay_ms": 358
+   "name": "美国5|@ripaojiedian",
+   "delay_ms": 404
   },
   {
    "name": "🇷🇺 俄罗斯 | RUS #1",
    "delay_ms": 427
   },
   {
-   "name": "美国5|@ripaojiedian",
-   "delay_ms": 647
+   "name": "🇪🇪 爱沙尼亚 | EST",
+   "delay_ms": 615
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 9",
+   "delay_ms": 626
   },
   {
    "name": "🇧🇷BR-151.244.213.45-0838",
-   "delay_ms": 652
+   "delay_ms": 631
   },
   {
    "name": "🇧🇷BR-151.244.213.54-0638",
-   "delay_ms": 652
+   "delay_ms": 645
   },
   {
    "name": "🇧🇷BR-151.244.213.27-0485",
-   "delay_ms": 688
+   "delay_ms": 654
   },
   {
-   "name": "🇧🇷 巴西 | BRA 9",
+   "name": "🇪🇪 爱沙尼亚 | EST 2",
+   "delay_ms": 654
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.9-0484",
+   "delay_ms": 722
+  },
+  {
+   "name": "🇮🇹 意大利 | ITA",
+   "delay_ms": 805
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 7",
+   "delay_ms": 930
+  },
+  {
+   "name": "ProxyPool | 🇧🇷 巴西 | BRA 7",
+   "delay_ms": 944
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 2",
+   "delay_ms": 950
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 10",
    "delay_ms": 953
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 5",
+   "delay_ms": 954
+  },
+  {
+   "name": "🇩🇪 德国 | DEU #4",
+   "delay_ms": 961
   },
   {
    "name": "JP_speednode_0047",
    "delay_ms": 970
   },
   {
-   "name": "🇩🇪 德国 | DEU 5",
-   "delay_ms": 971
+   "name": "🇩🇪 德国 | DEU 6",
+   "delay_ms": 973
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 9",
+   "delay_ms": 977
   },
   {
    "name": "🇧🇷 巴西 | BRA 8",
-   "delay_ms": 981
-  },
-  {
-   "name": "🇧🇷 巴西 | BRA 8 #2",
-   "delay_ms": 1002
-  },
-  {
-   "name": "🇧🇷 巴西 | BRA 5",
-   "delay_ms": 1018
-  },
-  {
-   "name": "🇩🇪 德国 | DEU 8",
-   "delay_ms": 1075
-  },
-  {
-   "name": "🇩🇪 德国 | DEU 7",
-   "delay_ms": 1093
-  },
-  {
-   "name": "🇩🇪 德国 | DEU 4",
-   "delay_ms": 1157
-  },
-  {
-   "name": "🇪🇪 爱沙尼亚 | EST 2",
-   "delay_ms": 1194
-  },
-  {
-   "name": "🇩🇪 德国 | DEU 16",
-   "delay_ms": 1196
-  },
-  {
-   "name": "🇩🇪DE_5|1.1MB/s",
-   "delay_ms": 1286
-  },
-  {
-   "name": "🇧🇷BR-151.244.213.9-0484",
-   "delay_ms": 1497
-  },
-  {
-   "name": "🇩🇪 德国 | DEU 9",
-   "delay_ms": 1557
+   "delay_ms": 978
   }
  ]
 }
