@@ -44,14 +44,14 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/pub && cp publish/* /tmp/pub/
           if git fetch origin gh-pages 2>/dev/null; then
             git checkout -B gh-pages origin/gh-pages
-            git rm -rf .
           else
             git checkout --orphan gh-pages
-            git rm -rf .
           fi
-          cp publish/* .
+          git rm -rf .
+          cp /tmp/pub/* .
           git add -A
           git commit -m "更新订阅 $(date -u '+%Y-%m-%d %H:%M UTC')" || echo "内容无变化"
           git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
