@@ -1,13 +1,16 @@
 {
- "updated_at": "2026-12-26 17:45:30 UTC+8",
+ "updated_at": "2026-12-26T20:37:27+08:00",
  "network": "CN-Shanghai",
  "total": 3860,
- "alive": 33,
- "asia_alive": 0,
+ "alive": 34,
  "top": [
   {
+   "name": "美国5|@ripaojiedian",
+   "delay_ms": 414
+  },
+  {
    "name": "🇬🇧GB-82.153.62.145-0839",
-   "delay_ms": 404
+   "delay_ms": 423
   },
   {
    "name": "🇷🇺 俄罗斯 | RUS #1",
@@ -15,75 +18,71 @@
   },
   {
    "name": "🇩🇪 德国 | DEU 9",
-   "delay_ms": 588
-  },
-  {
-   "name": "美国5|@ripaojiedian",
-   "delay_ms": 609
+   "delay_ms": 532
   },
   {
    "name": "🇧🇷BR-151.244.213.54-0638",
-   "delay_ms": 612
-  },
-  {
-   "name": "🇧🇷BR-151.244.213.45-0838",
-   "delay_ms": 633
-  },
-  {
-   "name": "🇧🇷BR-151.244.213.9-0484",
-   "delay_ms": 647
+   "delay_ms": 613
   },
   {
    "name": "🇪🇪 爱沙尼亚 | EST 2",
-   "delay_ms": 825
+   "delay_ms": 623
   },
   {
-   "name": "🇩🇪 德国 | DEU 20",
-   "delay_ms": 912
+   "name": "🇧🇷BR-151.244.213.27-0485",
+   "delay_ms": 638
   },
   {
-   "name": "🇧🇷 巴西 | BRA 2",
-   "delay_ms": 924
+   "name": "🇧🇷BR-151.244.213.9-0484",
+   "delay_ms": 648
   },
   {
-   "name": "🇩🇪 德国 | DEU 16",
-   "delay_ms": 968
+   "name": "🇧🇷BR-151.244.213.45-0838",
+   "delay_ms": 671
   },
   {
-   "name": "🇧🇷 巴西 | BRA 5",
-   "delay_ms": 975
+   "name": "JP_speednode_0047",
+   "delay_ms": 967
   },
   {
-   "name": "🇩🇪 德国 | DEU 6",
-   "delay_ms": 978
+   "name": "ProxyPool | 🇩🇪 德国 | DEU 8",
+   "delay_ms": 974
+  },
+  {
+   "name": "ProxyPool | 🇧🇷 巴西 | BRA 7",
+   "delay_ms": 987
   },
   {
    "name": "🇧🇷 巴西 | BRA 8 #2",
    "delay_ms": 1002
   },
   {
-   "name": "🇩🇪 德国 | DEU 4",
-   "delay_ms": 1014
+   "name": "🇩🇪 德国 | DEU 7",
+   "delay_ms": 1003
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 6",
+   "delay_ms": 1007
   },
   {
    "name": "🇩🇪 德国 | DEU 5",
-   "delay_ms": 1062
+   "delay_ms": 1017
   },
   {
-   "name": "ProxyPool | 🇩🇪 德国 | DEU 8",
-   "delay_ms": 1073
-  },
-  {
-   "name": "🇩🇪 德国 | DEU #4",
-   "delay_ms": 1089
+   "name": "🇩🇪 德国 | DEU 4",
+   "delay_ms": 1039
   },
   {
    "name": "🇮🇹 意大利 | ITA",
-   "delay_ms": 1101
+   "delay_ms": 1090
   },
   {
-   "name": "🇧🇷 巴西 | BRA 10",
-   "delay_ms": 1113
+   "name": "🇩🇪 德国 | DEU 8",
+   "delay_ms": 1096
+  },
+  {
+   "name": "ProxyPool | 🇩🇪 德国 | DEU 7",
+   "delay_ms": 1129
   }
  ]
 }
