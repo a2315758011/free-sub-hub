@@ -469,9 +469,9 @@ def build_publish_clash(alive):
         "log-level": "info",
         "proxies": alive,
         "proxy-groups": [
-            {"name": "🚀 自动选择", "type": "url-test", "url": DELAY_URL,
+            {"name": "✅ 测试通过", "type": "url-test", "url": DELAY_URL,
              "interval": 300, "tolerance": 50, "proxies": names},
-            {"name": "🔀 手动选择", "type": "select", "proxies": ["🚀 自动选择"] + names},
+            {"name": "🔀 手动选择", "type": "select", "proxies": ["✅ 测试通过"] + names},
         ],
         "rules": ["MATCH,🔀 手动选择"],
     }
