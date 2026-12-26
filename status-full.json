@@ -1,0 +1,101 @@
+{
+ "updated_at": "2026-12-27T07:50:00+08:00",
+ "network": "CN-Shanghai",
+ "total_candidates": 9160,
+ "alive": 135,
+ "note": "2026-12-27 merged 5 new sources (549 nodes, 13 alive): zhuhai:8, learnLi:2, free-nodes-735:3",
+ "top": [
+  {
+   "name": "[zhuhai]CN - zhuhai.uk",
+   "delay_ms": 138
+  },
+  {
+   "name": "[zhuhai]HK - zhuhai.uk",
+   "delay_ms": 164
+  },
+  {
+   "name": "[learnLi]🇧🇷BR_8|1.9MB/s",
+   "delay_ms": 609
+  },
+  {
+   "name": "[learnLi]🇩🇪DE_13|2.4MB/s",
+   "delay_ms": 624
+  },
+  {
+   "name": "[zhuhai]VN - zhuhai.uk",
+   "delay_ms": 720
+  },
+  {
+   "name": "[zhuhai]DE - zhuhai.uk 03",
+   "delay_ms": 765
+  },
+  {
+   "name": "[zhuhai]NL - zhuhai.uk 03",
+   "delay_ms": 878
+  },
+  {
+   "name": "[zhuhai]NL - zhuhai.uk 04",
+   "delay_ms": 893
+  },
+  {
+   "name": "[zhuhai]TH - zhuhai.uk",
+   "delay_ms": 1151
+  },
+  {
+   "name": "[zhuhai]KR - zhuhai.uk",
+   "delay_ms": 1267
+  },
+  {
+   "name": "[735]🇫🇷 法国 | HYSTERIA | 001",
+   "delay_ms": 1458
+  },
+  {
+   "name": "[735]🇺🇸 美国 | VLESS | 001",
+   "delay_ms": 1626
+  },
+  {
+   "name": "[735]🇺🇸 美国 | VLESS | 004",
+   "delay_ms": 2062
+  },
+  {
+   "name": "[fox]🇩🇪 Germany · PD7J",
+   "delay_ms": 413
+  },
+  {
+   "name": "[automerge]🇺🇸 美国 | USA",
+   "delay_ms": 446
+  },
+  {
+   "name": "[原]🇩🇪 德国 | DEU 9",
+   "delay_ms": 562
+  },
+  {
+   "name": "[原]美国5|@ripaojiedian",
+   "delay_ms": 618
+  },
+  {
+   "name": "[solispirit]🔥Join+Telegram:@Farah_VPN🟣#3608",
+   "delay_ms": 632
+  },
+  {
+   "name": "[原]🇧🇷BR-151.244.213.27-0485",
+   "delay_ms": 653
+  },
+  {
+   "name": "[原]🇧🇷BR-151.244.213.45-0838",
+   "delay_ms": 686
+  },
+  {
+   "name": "[solispirit]🔥Join+Telegram:@Farah_VPN🟣#4286",
+   "delay_ms": 808
+  },
+  {
+   "name": "[solispirit]🔥Join+Telegram:@Farah_VPN🟣#4156",
+   "delay_ms": 851
+  },
+  {
+   "name": "[solispirit]🔥Join+Telegram:@Farah_VPN🟣#2007",
+   "delay_ms": 912
+  }
+ ]
+}
