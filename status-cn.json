@@ -1,0 +1,88 @@
+{
+ "updated_at": "2026-12-26T17:10:05+08:00",
+ "network": "CN-Shanghai",
+ "total": 466,
+ "alive": 31,
+ "top": [
+  {
+   "name": "🇷🇺RU_1|1.4MB/s",
+   "delay_ms": 521
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.27-0485",
+   "delay_ms": 611
+  },
+  {
+   "name": "美国5|@ripaojiedian",
+   "delay_ms": 649
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.9-0484",
+   "delay_ms": 652
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 9",
+   "delay_ms": 669
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.54-0638",
+   "delay_ms": 671
+  },
+  {
+   "name": "🇪🇪 爱沙尼亚 | EST 2",
+   "delay_ms": 681
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 20",
+   "delay_ms": 885
+  },
+  {
+   "name": "JP_speednode_0047",
+   "delay_ms": 962
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 10",
+   "delay_ms": 990
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 7",
+   "delay_ms": 1000
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 5",
+   "delay_ms": 1018
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 6",
+   "delay_ms": 1071
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 8",
+   "delay_ms": 1087
+  },
+  {
+   "name": "🇮🇹 意大利 | ITA",
+   "delay_ms": 1089
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 7",
+   "delay_ms": 1098
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 4",
+   "delay_ms": 1098
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 16",
+   "delay_ms": 1104
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 9",
+   "delay_ms": 1352
+  },
+  {
+   "name": "🇬🇧GB-82.153.62.145-0839",
+   "delay_ms": 1392
+  }
+ ]
+}
