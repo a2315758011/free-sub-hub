@@ -4136,7 +4136,7 @@ proxies:
   udp: true
   _delay: 3859
 proxy-groups:
-- name: 🚀 自动选择
+- name: ✅ 测试通过
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
@@ -4611,7 +4611,7 @@ proxy-groups:
 - name: 🔀 手动选择
   type: select
   proxies:
-  - 🚀 自动选择
+  - ✅ 测试通过
   - 🇺🇸US-185.230.230.18-0164
   - 🇺🇸US-45.86.51.18-0169
   - 🇺🇸US-216.106.176.112-2046

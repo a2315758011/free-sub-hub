@@ -378,7 +378,7 @@ proxies:
   udp: true
   _delay: 1568
 proxy-groups:
-- name: 🚀 自动选择
+- name: ✅ 测试通过
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
@@ -418,7 +418,7 @@ proxy-groups:
 - name: 🔀 手动选择
   type: select
   proxies:
-  - 🚀 自动选择
+  - ✅ 测试通过
   - 🇷🇺RU_1|1.4MB/s
   - 🇧🇷BR-151.244.213.27-0485
   - 美国5|@ripaojiedian
