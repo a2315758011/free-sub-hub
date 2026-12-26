@@ -1,0 +1,133 @@
+{
+ "updated_at": "2026-12-26T07:47:37Z",
+ "sources": [
+  {
+   "name": "mahdibland/V2RayAggregator",
+   "ok": true,
+   "nodes": 3881,
+   "unsupported": 182,
+   "failed": 726
+  },
+  {
+   "name": "mahdibland/Eternity",
+   "ok": true,
+   "nodes": 200,
+   "unsupported": 0,
+   "failed": 0
+  },
+  {
+   "name": "ermaozi/v2ray",
+   "ok": true,
+   "nodes": 220,
+   "unsupported": 205,
+   "failed": 150
+  },
+  {
+   "name": "ermaozi/clash",
+   "ok": true,
+   "nodes": 321,
+   "unsupported": 209,
+   "failed": 0
+  },
+  {
+   "name": "ripaojiedian/freenode",
+   "ok": true,
+   "nodes": 22,
+   "unsupported": 0,
+   "failed": 0
+  },
+  {
+   "name": "peasoft/NoMoreWalls",
+   "ok": true,
+   "nodes": 214,
+   "unsupported": 215,
+   "failed": 171
+  }
+ ],
+ "total_parsed": 4858,
+ "duplicates_removed": 1001,
+ "merged": 3857,
+ "alive": 32,
+ "top": [
+  {
+   "name": "🇷🇺RU_1|1.4MB/s",
+   "delay_ms": 500
+  },
+  {
+   "name": "美国5|@ripaojiedian",
+   "delay_ms": 538
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.27-0485",
+   "delay_ms": 647
+  },
+  {
+   "name": "🇬🇧 英国 | GBR #2",
+   "delay_ms": 652
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.54-0638",
+   "delay_ms": 666
+  },
+  {
+   "name": "🇱🇻 拉脱维亚 | LVA 2",
+   "delay_ms": 727
+  },
+  {
+   "name": "🇪🇪 爱沙尼亚 | EST 2",
+   "delay_ms": 898
+  },
+  {
+   "name": "ProxyPool | 🇧🇷 巴西 | BRA 7",
+   "delay_ms": 926
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 2",
+   "delay_ms": 927
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 20",
+   "delay_ms": 964
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 7",
+   "delay_ms": 983
+  },
+  {
+   "name": "JP_speednode_0047",
+   "delay_ms": 989
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 6",
+   "delay_ms": 1014
+  },
+  {
+   "name": "🇮🇹 意大利 | ITA",
+   "delay_ms": 1064
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 5",
+   "delay_ms": 1080
+  },
+  {
+   "name": "🇩🇪 德国 | DEU 7",
+   "delay_ms": 1084
+  },
+  {
+   "name": "🇪🇪 爱沙尼亚 | EST",
+   "delay_ms": 1131
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 9",
+   "delay_ms": 1432
+  },
+  {
+   "name": "🇧🇷 巴西 | BRA 5",
+   "delay_ms": 1432
+  },
+  {
+   "name": "🇧🇷BR-151.244.213.45-0838",
+   "delay_ms": 1452
+  }
+ ]
+}
