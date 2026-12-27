@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:04:02Z",
+ "updated_at": "2026-12-27T17:09:44Z",
  "sources": [
   {
    "name": "mahdibland/V2RayAggregator",
@@ -18,15 +18,15 @@
   {
    "name": "ermaozi/v2ray",
    "ok": true,
-   "nodes": 229,
-   "unsupported": 199,
-   "failed": 191
+   "nodes": 225,
+   "unsupported": 211,
+   "failed": 194
   },
   {
    "name": "ermaozi/clash",
    "ok": true,
-   "nodes": 342,
-   "unsupported": 212,
+   "nodes": 310,
+   "unsupported": 230,
    "failed": 0
   },
   {
@@ -39,95 +39,95 @@
   {
    "name": "peasoft/NoMoreWalls",
    "ok": true,
-   "nodes": 204,
-   "unsupported": 214,
-   "failed": 158
+   "nodes": 215,
+   "unsupported": 198,
+   "failed": 163
   }
  ],
- "total_parsed": 4648,
- "duplicates_removed": 1008,
- "merged": 3640,
- "alive": 480,
+ "total_parsed": 4623,
+ "duplicates_removed": 992,
+ "merged": 3631,
+ "alive": 479,
  "top": [
   {
-   "name": "🇨🇦CA-178.93.212.153-0498",
+   "name": "🇺🇸US-38.68.134.94-0220",
    "delay_ms": 27
   },
   {
-   "name": "🇨🇦CA-178.93.212.216-0202",
-   "delay_ms": 27
-  },
-  {
-   "name": "🇨🇦CA-178.93.212.189-0192",
-   "delay_ms": 27
-  },
-  {
-   "name": "🇨🇦CA-178.93.212.126-5116",
+   "name": "🇺🇸US-167.88.62.69-0212",
    "delay_ms": 28
   },
   {
-   "name": "🇨🇦CA-178.93.212.162-0169",
-   "delay_ms": 28
+   "name": "🇺🇸US-158.173.4.209-0221",
+   "delay_ms": 54
   },
   {
-   "name": "🇨🇦CA-178.93.212.207-5122",
-   "delay_ms": 28
+   "name": "🇺🇸US-68.67.199.108-0154",
+   "delay_ms": 55
   },
   {
-   "name": "🇨🇦CA-178.93.212.171-0258",
-   "delay_ms": 28
+   "name": "🇺🇸US-158.173.4.9-0612",
+   "delay_ms": 55
   },
   {
-   "name": "🇨🇦CA-178.93.212.234-0159",
-   "delay_ms": 29
+   "name": "🇺🇸US-216.122.186.18-0165",
+   "delay_ms": 56
   },
   {
-   "name": "🇨🇦CA-178.93.212.27-0191",
-   "delay_ms": 29
+   "name": "🇺🇸US-38.22.17.129-0203",
+   "delay_ms": 58
   },
   {
-   "name": "🇨🇦CA-178.93.212.180-0187",
-   "delay_ms": 29
+   "name": "🇺🇸US-216.122.186.45-0173",
+   "delay_ms": 60
   },
   {
-   "name": "🇨🇦CA-178.93.212.36-0289",
-   "delay_ms": 29
+   "name": "🇺🇸US-167.88.63.15-0228",
+   "delay_ms": 62
   },
   {
-   "name": "🇨🇦CA-178.93.212.90-0188",
-   "delay_ms": 29
+   "name": "🇺🇸US-38.121.43.231-0197",
+   "delay_ms": 63
   },
   {
-   "name": "🇨🇦CA-178.93.212.63-0493",
-   "delay_ms": 29
+   "name": "🇺🇸US-68.67.199.225-0180",
+   "delay_ms": 64
   },
   {
-   "name": "🇨🇦CA-178.93.212.108-0182",
-   "delay_ms": 30
+   "name": "🇺🇸US-172.111.36.151-0199",
+   "delay_ms": 65
   },
   {
-   "name": "🇨🇦CA-178.93.212.99-5100",
-   "delay_ms": 30
+   "name": "🇺🇸US-173.244.56.6-0204",
+   "delay_ms": 67
   },
   {
-   "name": "🇨🇦CA-178.93.212.135-0196",
-   "delay_ms": 30
+   "name": "🇺🇸US-68.67.199.171-0171",
+   "delay_ms": 68
   },
   {
-   "name": "🇨🇦CA-178.93.212.81-0194",
-   "delay_ms": 30
+   "name": "🇺🇸US-193.151.160.18-0211",
+   "delay_ms": 68
   },
   {
-   "name": "🇨🇦CA-178.93.212.72-0175",
-   "delay_ms": 30
+   "name": "🇲🇽MX-151.242.20.18-0172",
+   "delay_ms": 69
   },
   {
-   "name": "🇨🇦CA-178.93.212.18-0155",
-   "delay_ms": 32
+   "name": "🇲🇽MX-151.242.20.36-0177",
+   "delay_ms": 69
   },
   {
-   "name": "🇨🇦CA-178.93.212.225-0193",
-   "delay_ms": 33
+   "name": "🇺🇦UA-178.93.231.9-0167",
+   "delay_ms": 70
+  },
+  {
+   "name": "🇺🇸US-173.244.56.9-0331",
+   "delay_ms": 72
+  },
+  {
+   "name": "🇲🇽MX-151.242.20.27-0184",
+   "delay_ms": 73
   }
  ]
 }
