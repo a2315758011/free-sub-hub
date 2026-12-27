@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T08:55:00+08:00",
+ "updated_at": "2026-12-27T09:05:00+08:00",
  "total_nodes": 141,
  "by_type": {
   "ss": 11,
@@ -34,6 +34,55 @@
   "alive_new": 16,
   "note": "上海出口实测，两轮并集"
  },
- "ganzhou_test": "进行中：公司电脑（北京移动出口）延迟实测",
+ "ganzhou_test": {
+  "network": "CN-Beijing-Mobile（公司电脑出口，非赣州联通家宽）",
+  "tested": 138,
+  "alive": 19,
+  "under_100ms": 0,
+  "fastest_ms": 561,
+  "top10": [
+   {
+    "node": "[原]美国5|@ripaojiedian",
+    "delay_ms": 561
+   },
+   {
+    "node": "[原]🇬🇧GB-82.153.62.145-0839",
+    "delay_ms": 585
+   },
+   {
+    "node": "[原]🇧🇷BR-151.244.213.45-0838",
+    "delay_ms": 762
+   },
+   {
+    "node": "[原]🇧🇷BR-151.244.213.27-0485",
+    "delay_ms": 767
+   },
+   {
+    "node": "[barabama]🇺🇸US_260|9.1MB/s|R002-260618 [28f82e61f6",
+    "delay_ms": 801
+   },
+   {
+    "node": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7",
+    "delay_ms": 815
+   },
+   {
+    "node": "[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705",
+    "delay_ms": 832
+   },
+   {
+    "node": "[barabama]🇺🇸US_48|8.8MB/s|R002-260618 [e9d3f0ff197",
+    "delay_ms": 841
+   },
+   {
+    "node": "[barabama]🇺🇸US_147|4.3MB/s|R002-260618 [9337b53080",
+    "delay_ms": 845
+   },
+   {
+    "node": "[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c",
+    "delay_ms": 846
+   }
+  ],
+  "note": "单轮实测；赣州家宽测试待家用电脑在线后补测"
+ },
  "warning": "免费公共节点由陌生人运营，勿登录重要账号"
 }
