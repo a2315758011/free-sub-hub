@@ -1,88 +1,88 @@
 {
-  "updated_at": "2026-12-28T14:14:29+08:00",
-  "total_nodes": 62,
-  "by_type": {
-    "ss": 11,
-    "vmess": 29,
-    "trojan": 15,
-    "vless": 25,
-    "http": 34,
-    "socks5": 10,
-    "hysteria": 17
+ "updated_at": "2026-12-28T14:34:47+08:00",
+ "network": "CN-Shanghai",
+ "total": 62,
+ "alive": 61,
+ "top": [
+  {
+   "name": "TW - zhuhai.uk 02",
+   "delay_ms": 261
   },
-  "by_region": {
-    "德国": 12,
-    "美国": 54,
-    "其他": 64,
-    "日本": 1,
-    "法国": 4,
-    "香港": 3,
-    "韩国": 1,
-    "新加坡": 1,
-    "台湾": 1
+  {
+   "name": "[zhuhai]KR - zhuhai.uk",
+   "delay_ms": 491
   },
-  "sources_merged": [
-    "原122节点池",
-    "clashfree(60)",
-    "free-nodes-735(91)",
-    "zhuhai(30)",
-    "haiwanai(160)",
-    "learnLi(338)"
-  ],
-  "sandbox_test": {
-    "tested": 62,
-    "alive_new": 62,
-    "note": "按用户2026-12-28客户端实测清理，仅保留存活节点"
+  {
+   "name": "[zhuhai]CN - zhuhai.uk",
+   "delay_ms": 645
   },
-  "ganzhou_test": {
-    "network": "CN-Beijing-Mobile（公司电脑出口，非赣州联通家宽）",
-    "tested": 138,
-    "alive": 19,
-    "under_100ms": 0,
-    "fastest_ms": 561,
-    "top10": [
-      {
-        "node": "[原]美国5|@ripaojiedian",
-        "delay_ms": 561
-      },
-      {
-        "node": "[原]🇬🇧GB-82.153.62.145-0839",
-        "delay_ms": 585
-      },
-      {
-        "node": "[原]🇧🇷BR-151.244.213.45-0838",
-        "delay_ms": 762
-      },
-      {
-        "node": "[原]🇧🇷BR-151.244.213.27-0485",
-        "delay_ms": 767
-      },
-      {
-        "node": "[barabama]🇺🇸US_260|9.1MB/s|R002-260618 [28f82e61f6",
-        "delay_ms": 801
-      },
-      {
-        "node": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7",
-        "delay_ms": 815
-      },
-      {
-        "node": "[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705",
-        "delay_ms": 832
-      },
-      {
-        "node": "[barabama]🇺🇸US_48|8.8MB/s|R002-260618 [e9d3f0ff197",
-        "delay_ms": 841
-      },
-      {
-        "node": "[barabama]🇺🇸US_147|4.3MB/s|R002-260618 [9337b53080",
-        "delay_ms": 845
-      },
-      {
-        "node": "[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c",
-        "delay_ms": 846
-      }
-    ],
-    "note": "单轮实测；赣州家宽测试待家用电脑在线后补测"
+  {
+   "name": "[原]美国5|@ripaojiedian",
+   "delay_ms": 651
   },
-  "warning": "免费公共节点由陌生人运营，勿登录重要账号"
+  {
+   "name": "[zhuhai]NL - zhuhai.uk 04",
+   "delay_ms": 811
+  },
+  {
+   "name": "[barabama]🇺🇸US_1946|8.3MB/s|R002-260618 [1ac4d958cac3]",
+   "delay_ms": 889
+  },
+  {
+   "name": "[barabama]🇺🇸US_2303|9.4MB/s|R002-260618 [430dc52727da]",
+   "delay_ms": 917
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (8)",
+   "delay_ms": 935
+  },
+  {
+   "name": "[barabama]🇺🇸US_48|8.8MB/s|R002-260618 [e9d3f0ff1971]",
+   "delay_ms": 940
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (10)",
+   "delay_ms": 941
+  },
+  {
+   "name": "[barabama]🇺🇸US_53|9.9MB/s|R002-260618 [64978f0d8d4f]",
+   "delay_ms": 950
+  },
+  {
+   "name": "[barabama]🇺🇸US_229|7.1MB/s|R002-260618 [2de002ba6865]",
+   "delay_ms": 951
+  },
+  {
+   "name": "[barabama]🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]",
+   "delay_ms": 958
+  },
+  {
+   "name": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]",
+   "delay_ms": 983
+  },
+  {
+   "name": "[barabama]🇺🇸US_176|7.1MB/s|R002-260618 [8adea5513ae3]",
+   "delay_ms": 992
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4",
+   "delay_ms": 1002
+  },
+  {
+   "name": "[barabama]🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]",
+   "delay_ms": 1008
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (12)",
+   "delay_ms": 1014
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (5)",
+   "delay_ms": 1019
+  },
+  {
+   "name": "[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c08c]",
+   "delay_ms": 1029
+  }
+ ]
 }
