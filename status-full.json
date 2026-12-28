@@ -1,88 +1,88 @@
 {
- "updated_at": "2026-12-28T14:34:47+08:00",
+ "updated_at": "2026-12-28T17:36:44+08:00",
  "network": "CN-Shanghai",
- "total": 62,
- "alive": 61,
+ "total": 61,
+ "alive": 60,
  "top": [
   {
-   "name": "TW - zhuhai.uk 02",
-   "delay_ms": 261
+   "name": "[zhuhai]CN - zhuhai.uk",
+   "delay_ms": 158
   },
   {
    "name": "[zhuhai]KR - zhuhai.uk",
-   "delay_ms": 491
+   "delay_ms": 341
   },
   {
-   "name": "[zhuhai]CN - zhuhai.uk",
-   "delay_ms": 645
+   "name": "[zhuhai]VN - zhuhai.uk",
+   "delay_ms": 612
   },
   {
-   "name": "[原]美国5|@ripaojiedian",
-   "delay_ms": 651
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (11)",
+   "delay_ms": 853
   },
   {
-   "name": "[zhuhai]NL - zhuhai.uk 04",
-   "delay_ms": 811
+   "name": "[barabama]🇺🇸US_370|5.1MB/s|R002-260618 [39054f90cbcc]",
+   "delay_ms": 887
   },
   {
-   "name": "[barabama]🇺🇸US_1946|8.3MB/s|R002-260618 [1ac4d958cac3]",
-   "delay_ms": 889
+   "name": "[barabama]🇺🇸US_801|7.7MB/s|R002-260618 [9e4a386c3d75]",
+   "delay_ms": 893
   },
   {
-   "name": "[barabama]🇺🇸US_2303|9.4MB/s|R002-260618 [430dc52727da]",
+   "name": "[原]🇪🇪 爱沙尼亚 | EST",
    "delay_ms": 917
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (8)",
-   "delay_ms": 935
+   "name": "[zhuhai]NL - zhuhai.uk 03",
+   "delay_ms": 922
   },
   {
-   "name": "[barabama]🇺🇸US_48|8.8MB/s|R002-260618 [e9d3f0ff1971]",
-   "delay_ms": 940
+   "name": "[zhuhai]NL - zhuhai.uk 04",
+   "delay_ms": 925
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (10)",
+   "name": "[barabama]🇺🇸US_371|9.5MB/s|R002-260618 [2031b741041b]",
+   "delay_ms": 928
+  },
+  {
+   "name": "[barabama]🇺🇸US_260|9.1MB/s|R002-260618 [28f82e61f675]",
+   "delay_ms": 928
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (2)",
+   "delay_ms": 933
+  },
+  {
+   "name": "[barabama]🇺🇸US_178|6.3MB/s|R002-260618 [e50d3013ea8a]",
    "delay_ms": 941
   },
   {
-   "name": "[barabama]🇺🇸US_53|9.9MB/s|R002-260618 [64978f0d8d4f]",
-   "delay_ms": 950
-  },
-  {
-   "name": "[barabama]🇺🇸US_229|7.1MB/s|R002-260618 [2de002ba6865]",
-   "delay_ms": 951
-  },
-  {
-   "name": "[barabama]🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]",
-   "delay_ms": 958
-  },
-  {
-   "name": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]",
-   "delay_ms": 983
-  },
-  {
-   "name": "[barabama]🇺🇸US_176|7.1MB/s|R002-260618 [8adea5513ae3]",
-   "delay_ms": 992
+   "name": "[barabama]🇺🇸US_2302|6.7MB/s|R002-260618 [c3dbb088df2e]",
+   "delay_ms": 941
   },
   {
    "name": "[barabama]🇺🇸_US_美国_IPV4",
-   "delay_ms": 1002
+   "delay_ms": 946
   },
   {
-   "name": "[barabama]🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]",
-   "delay_ms": 1008
+   "name": "[barabama]🇺🇸US_454|8.3MB/s|R002-260618 [81fd24a10fa2]",
+   "delay_ms": 953
+  },
+  {
+   "name": "[barabama]🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]",
+   "delay_ms": 954
+  },
+  {
+   "name": "[barabama]🇺🇸US_1526|6.7MB/s|P002-260618 [74cc55d252c8]",
+   "delay_ms": 959
   },
   {
    "name": "[barabama]🇺🇸_US_美国_IPV4 (12)",
-   "delay_ms": 1014
+   "delay_ms": 969
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (5)",
-   "delay_ms": 1019
-  },
-  {
-   "name": "[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c08c]",
-   "delay_ms": 1029
+   "name": "[barabama]🇺🇸US_147|4.3MB/s|R002-260618 [9337b5308008]",
+   "delay_ms": 970
   }
  ]
 }
