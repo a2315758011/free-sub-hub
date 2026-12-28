@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T14:12:56+08:00",
-  "total_nodes": 61,
+  "updated_at": "2026-12-28T14:14:29+08:00",
+  "total_nodes": 62,
   "by_type": {
     "ss": 11,
     "vmess": 29,
@@ -30,9 +30,9 @@
     "learnLi(338)"
   ],
   "sandbox_test": {
-    "tested": 141,
-    "alive_new": 61,
-    "note": "上海出口实测，仅保留存活节点"
+    "tested": 62,
+    "alive_new": 62,
+    "note": "按用户2026-12-28客户端实测清理，仅保留存活节点"
   },
   "ganzhou_test": {
     "network": "CN-Beijing-Mobile（公司电脑出口，非赣州联通家宽）",

@@ -59,6 +59,17 @@ proxies:
   username: 'null'
   udp: true
   _delay: 1143
+- name: '[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705838]'
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+  _delay: 1199
 - name: '[barabama]🇺🇸US_147|4.3MB/s|R002-260618 [9337b5308008]'
   password: 'null'
   port: 9002
@@ -768,6 +779,7 @@ proxy-groups:
   - '[barabama]🇺🇸US_801|7.7MB/s|R002-260618 [9e4a386c3d75]'
   - '[barabama]🇺🇸_US_美国_IPV4 (17)'
   - '[barabama]🇫🇷_FR_法国_IPV4'
+  - '[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705838]'
 - name: 🔀 手动选择
   type: select
   proxies:
@@ -776,6 +788,7 @@ proxy-groups:
   - '[barabama]🇺🇸US_260|9.1MB/s|R002-260618 [28f82e61f675]'
   - '[barabama]🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]'
   - '[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]'
+  - '[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705838]'
   - '[barabama]🇺🇸US_147|4.3MB/s|R002-260618 [9337b5308008]'
   - '[barabama]🇺🇸US_801|7.7MB/s|R002-260618 [9e4a386c3d75]'
   - '[barabama]🇺🇸_US_美国_IPV4 (3)'
