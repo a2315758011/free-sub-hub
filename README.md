@@ -18,6 +18,10 @@
 5. 存活节点按延迟排序，生成订阅发布到 gh-pages 分支
 6. 无存活节点时不发布，保留上次有效订阅
 
+## 来源台账
+
+所有已提取、已测试过的订阅来源记录在 [sources.json](sources.json)。新增来源前先查重，避免重复提取、重复测试；每轮提取测试后把结果补记进去。
+
 ## 使用
 
 在 Clash / Mihomo / Stash 等客户端中导入上面的 Clash 订阅链接即可；V2RayN / V2RayNG 用 v2ray.txt；sing-box 客户端用 sing-box.json。

@@ -1,0 +1,231 @@
+{
+  "_说明": "订阅来源台账：记录所有已提取、已测试过的订阅来源。新增来源前先按名称或URL在本文件查重，避免重复提取、重复测试；每轮提取测试后把结果补记进来。",
+  "_字段说明": {
+    "pool": "base=每3小时周期测试的基础池(pipeline.py SOURCES)；expansion=2026-12-26扩充轮一次性全量测试；frontend=2026-12-27前台并入实测版的补充来源",
+    "extracted_nodes": "该来源单次提取到的节点数(格式校验前)",
+    "alive": "合并去重后国内实测(mihomo上海出口)存活数；null=未单独统计",
+    "in_pool_20261228": "截至2026-12-28在141节点实测版clash-cn-full.yaml中的节点数(按名称前缀统计)",
+    "prefix": "节点名称前缀，用于在订阅文件中识别来源"
+  },
+  "updated_at": "2026-12-28",
+  "current_pool": {
+    "total": 141,
+    "file": "clash-cn-full.yaml (gh-pages)",
+    "note": "基础池466节点中29个存活；扩充轮8796节点合并去重8611个、存活122个；2026-12-27前台再并入5个来源后为141个"
+  },
+  "sources": [
+    {
+      "name": "mahdibland/V2RayAggregator",
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
+      "format": "base64",
+      "pool": "base",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 3881,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": "[原]",
+      "notes": "基础池主力，含大量失效节点"
+    },
+    {
+      "name": "mahdibland/Eternity",
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt",
+      "format": "base64",
+      "pool": "base",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 200,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": "[原]"
+    },
+    {
+      "name": "ermaozi/v2ray",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
+      "format": "base64",
+      "pool": "base",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 220,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": "[原]"
+    },
+    {
+      "name": "ermaozi/clash",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
+      "format": "clash",
+      "pool": "base",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 321,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": "[原]"
+    },
+    {
+      "name": "ripaojiedian/freenode",
+      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
+      "format": "base64",
+      "pool": "base",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 22,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": "[原]",
+      "notes": "另有 /main/clash 入口，同一仓库勿重复添加"
+    },
+    {
+      "name": "peasoft/NoMoreWalls",
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+      "format": "base64",
+      "pool": "base",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 214,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": "[原]",
+      "notes": "扩充轮另用 list.yml 入口再提过一次，同一仓库勿重复添加"
+    },
+    {
+      "name": "FoxDetector top500",
+      "url": "https://sub.foxdetector.com/en/top500/clash.yaml",
+      "format": "clash",
+      "pool": "expansion",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 500,
+      "alive": 1,
+      "in_pool_20261228": 1,
+      "prefix": "[fox]",
+      "notes": "宣称5830个检测通过节点，国内实测仅1个可用，性价比极低"
+    },
+    {
+      "name": "Au1rxx/free-vpn-subscriptions",
+      "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml",
+      "format": "clash",
+      "pool": "expansion",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": 2000,
+      "alive": 1,
+      "in_pool_20261228": 1,
+      "prefix": "[au1rxx]",
+      "notes": "宣称2000精选节点，国内实测仅1个可用"
+    },
+    {
+      "name": "chengaopan/AutoMergePublicNodes",
+      "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
+      "format": "clash",
+      "pool": "expansion",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": null,
+      "alive": 19,
+      "in_pool_20261228": 19,
+      "prefix": "[automerge]",
+      "notes": "扩充轮贡献第二多"
+    },
+    {
+      "name": "SoliSpirit/v2ray-configs",
+      "url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt",
+      "format": "base64",
+      "pool": "expansion",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": null,
+      "alive": 13,
+      "in_pool_20261228": 13,
+      "prefix": "[solispirit]"
+    },
+    {
+      "name": "Pawdroid/Free-servers",
+      "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub",
+      "format": "base64",
+      "pool": "expansion",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": null,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": null,
+      "notes": "扩充轮已提取测试，存活贡献未单独统计"
+    },
+    {
+      "name": "Barabama/FreeNodes (merged)",
+      "url": "https://github.com/Barabama/FreeNodes",
+      "format": "merged",
+      "pool": "expansion",
+      "first_extracted": "2026-12-26",
+      "extracted_nodes": null,
+      "alive": 59,
+      "in_pool_20261228": 59,
+      "prefix": "[barabama]",
+      "notes": "扩充轮贡献最多(59个)"
+    },
+    {
+      "name": "clashfree",
+      "url": null,
+      "format": null,
+      "pool": "frontend",
+      "first_extracted": "2026-12-27",
+      "extracted_nodes": 60,
+      "alive": null,
+      "in_pool_20261228": null,
+      "prefix": null,
+      "notes": "2026-12-27前台(ChatGPT)并入实测版，订阅地址待补记"
+    },
+    {
+      "name": "free-nodes-735",
+      "url": null,
+      "format": null,
+      "pool": "frontend",
+      "first_extracted": "2026-12-27",
+      "extracted_nodes": 91,
+      "alive": null,
+      "in_pool_20261228": 3,
+      "prefix": "[735]",
+      "notes": "订阅地址待补记"
+    },
+    {
+      "name": "zhuhai",
+      "url": null,
+      "format": null,
+      "pool": "frontend",
+      "first_extracted": "2026-12-27",
+      "extracted_nodes": 30,
+      "alive": null,
+      "in_pool_20261228": 8,
+      "prefix": "[zhuhai]",
+      "notes": "订阅地址待补记"
+    },
+    {
+      "name": "haiwanai",
+      "url": null,
+      "format": null,
+      "pool": "frontend",
+      "first_extracted": "2026-12-27",
+      "extracted_nodes": 160,
+      "alive": null,
+      "in_pool_20261228": 0,
+      "prefix": null,
+      "notes": "订阅地址待补记；当前池中未见其前缀节点"
+    },
+    {
+      "name": "learnLi",
+      "url": null,
+      "format": null,
+      "pool": "frontend",
+      "first_extracted": "2026-12-27",
+      "extracted_nodes": 338,
+      "alive": null,
+      "in_pool_20261228": 2,
+      "prefix": "[learnLi]",
+      "notes": "订阅地址待补记"
+    }
+  ],
+  "test_method": "mihomo内核逐节点过代理访问 gstatic 204；基础池每3小时(沙箱上海出口)；扩充池用 scripts/full_test.py 全量复测",
+  "candidates_not_yet_extracted": [
+    {
+      "name": "Ruk1ng001/freeSub",
+      "url": "https://github.com/1along/freesub",
+      "note": "2026-12-26调研发现，尚未提取测试"
+    },
+    {
+      "name": "nodesradar",
+      "url": "https://github.com/nodesradar/nodesradar-en",
+      "note": "每6小时更新、德国/新加坡测试出口，尚未提取测试"
+    }
+  ]
+}
