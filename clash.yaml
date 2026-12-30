@@ -3855,6 +3855,15 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   _delay: 4789
+- name: '[毒舌] vmess-v2ray.cool'
+  type: vmess
+  server: v2ray.cool
+  port: 10086
+  uuid: a3482e88-686a-4a58-8126-99c9df64b7bf
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 proxy-groups:
 - name: ✅ 测试通过
   type: url-test
@@ -4299,6 +4308,7 @@ proxy-groups:
   - 🇺🇸US-15.204.247.206-3298
   - 🇨🇦CA-51.79.85.185-0890
   - 🇫🇷FR-38.109.228.144-0929
+  - '[毒舌] vmess-v2ray.cool'
 - name: 🔀 手动选择
   type: select
   proxies:
@@ -4740,6 +4750,7 @@ proxy-groups:
   - 🇺🇸US-15.204.247.206-3298
   - 🇨🇦CA-51.79.85.185-0890
   - 🇫🇷FR-38.109.228.144-0929
+  - '[毒舌] vmess-v2ray.cool'
 rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
