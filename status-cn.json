@@ -1,90 +1,90 @@
 {
- "updated_at": "2026-12-30T23:41:15+08:00",
+ "updated_at": "2026-12-31T05:40:00+08:00",
  "network": "CN-Shanghai",
- "total": 51,
- "alive": 44,
- "stable_alive": 38,
- "trial_alive": 6,
+ "total": 44,
+ "alive": 42,
+ "stable_alive": 37,
+ "trial_alive": 5,
  "top": [
   {
    "name": "[looomix] Trojan-022",
-   "delay_ms": 83
+   "delay_ms": 96
   },
   {
    "name": "[looomix] 🇨🇳 CN-Trojan-019",
-   "delay_ms": 92
+   "delay_ms": 105
   },
   {
    "name": "[zhuhai]CN - zhuhai.uk",
-   "delay_ms": 177
+   "delay_ms": 202
   },
   {
    "name": "[原]美国5|@ripaojiedian",
-   "delay_ms": 663
+   "delay_ms": 422
   },
   {
-   "name": "[barabama]🇺🇸US_133|1.5MB/s|K001-260618 [e570d33fa903]",
-   "delay_ms": 775
-  },
-  {
-   "name": "[looomix] 🇮🇹 IT-Vmess-799",
-   "delay_ms": 861
-  },
-  {
-   "name": "[zhuhai]NL - zhuhai.uk 04",
-   "delay_ms": 911
-  },
-  {
-   "name": "[barabama]🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]",
-   "delay_ms": 1013
-  },
-  {
-   "name": "[ermaozi] 🇮🇹 意大利 | ITA 7",
-   "delay_ms": 1028
-  },
-  {
-   "name": "[barabama]🇺🇸US_52|4.1MB/s|R002-260618 [5385a051842e]",
-   "delay_ms": 1048
-  },
-  {
-   "name": "[ermaozi] 🇮🇹 意大利 | ITA #10",
-   "delay_ms": 1076
-  },
-  {
-   "name": "[barabama]🇺🇸US_444|8.0MB/s|R002-260618 [bb440755d999]",
-   "delay_ms": 1121
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (10)",
-   "delay_ms": 1138
-  },
-  {
-   "name": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]",
-   "delay_ms": 1162
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (12)",
-   "delay_ms": 1201
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (4)",
-   "delay_ms": 1212
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4",
-   "delay_ms": 1350
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (2)",
+   "delay_ms": 592
   },
   {
    "name": "[barabama]🇺🇸_US_美国_IPV4 (5)",
-   "delay_ms": 1377
+   "delay_ms": 667
   },
   {
-   "name": "[solispirit]🔥Join+Telegram:@Farah_VPN🟣#2147",
-   "delay_ms": 1464
+   "name": "[barabama]🇺🇸_US_美国_IPV4",
+   "delay_ms": 678
   },
   {
-   "name": "[barabama]🇺🇸US_370|5.1MB/s|R002-260618 [39054f90cbcc]",
-   "delay_ms": 1475
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (17)",
+   "delay_ms": 681
+  },
+  {
+   "name": "[barabama]🇺🇸US_133|1.5MB/s|K001-260618 [e570d33fa903]",
+   "delay_ms": 687
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (10)",
+   "delay_ms": 695
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (18)",
+   "delay_ms": 697
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (3)",
+   "delay_ms": 701
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (9)",
+   "delay_ms": 714
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (4)",
+   "delay_ms": 720
+  },
+  {
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA #10",
+   "delay_ms": 753
+  },
+  {
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA 7",
+   "delay_ms": 764
+  },
+  {
+   "name": "[zhuhai]NL - zhuhai.uk 04",
+   "delay_ms": 772
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (12)",
+   "delay_ms": 783
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (8)",
+   "delay_ms": 789
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (11)",
+   "delay_ms": 806
   }
  ]
 }
