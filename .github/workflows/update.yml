@@ -31,6 +31,16 @@ jobs:
           sudo mv mihomo /usr/local/bin/mihomo
           mihomo -v
 
+      - name: Fetch pool state from gh-pages
+        run: |
+          # 两池状态文件由上一轮发布到 gh-pages，拉回来供流水线读
+          if git fetch origin gh-pages 2>/dev/null; then
+            git show origin/gh-pages:pool_state.json > pool_state.json 2>/dev/null || echo '{"in_use":[],"trial":[],"promotion_streak_required":24}' > pool_state.json
+          else
+            echo '{"in_use":[],"trial":[],"promotion_streak_required":24}' > pool_state.json
+          fi
+          echo "pool_state: in_use=$(python3 -c "import json;print(len(json.load(open('pool_state.json')).get('in_use',[])))") trial=$(python3 -c "import json;print(len(json.load(open('pool_state.json')).get('trial',[])))")"
+
       - name: Run pipeline
         env:
           MIHOMO_BIN: /usr/local/bin/mihomo
@@ -38,8 +48,8 @@ jobs:
 
       - name: Publish to gh-pages
         run: |
-          if [ ! -s publish/clash.yaml ]; then
-            echo "没有存活节点，跳过发布（保留上次有效订阅）"
+          if [ ! -s publish/clash-cn-full.yaml ]; then
+            echo "两池全量为空，跳过发布（保留上次有效订阅）"
             exit 1
           fi
           git config user.name "github-actions[bot]"
@@ -47,15 +57,11 @@ jobs:
           mkdir -p /tmp/pub && cp publish/* /tmp/pub/
           if git fetch origin gh-pages 2>/dev/null; then
             git checkout -B gh-pages origin/gh-pages
-            # 保留扩充版订阅（cn-full 三件套），防止被流水线覆盖
-            for f in clash-cn-full.yaml v2ray-cn-full.txt status-full.json; do
-              [ -s "$f" ] && cp "$f" /tmp/pub/
-            done
           else
             git checkout --orphan gh-pages
           fi
           git rm -rf .
           cp /tmp/pub/* .
           git add -A
-          git commit -m "更新订阅 $(date -u '+%Y-%m-%d %H:%M UTC')" || echo "内容无变化"
+          git commit -m "更新订阅（两池）$(date -u '+%Y-%m-%d %H:%M UTC')" || echo "内容无变化"
           git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

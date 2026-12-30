@@ -521,9 +521,91 @@ code{{background:#eee;padding:.1rem .3rem;border-radius:4px;font-size:.85rem}}
 </body></html>"""
 
 
+def load_pool_state():
+    """读两池状态文件（工作流发布前从 gh-pages 拉到仓库根目录）。"""
+    path = os.path.join(ROOT, "pool_state.json")
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except Exception as e:
+            log(f"!! pool_state.json 读取失败，按空池处理: {e}")
+    return {"in_use": [], "trial": [], "promotion_streak_required": 24}
+
+
+def node_key(p):
+    return (p.get("type"), p.get("server"), p.get("port"),
+            p.get("cipher") or p.get("uuid") or "")
+
+
+def update_pools(state, alive):
+    """按本轮测速结果更新两池：观察池连续存活达阈值转正；死亡节点剔除。"""
+    alive_keys = {node_key(p): p for p in alive}
+    streak_need = state.get("promotion_streak_required", 24)
+
+    new_in_use, promoted = [], []
+    for p in state.get("in_use", []):
+        if node_key(p) in alive_keys:
+            new_in_use.append(p)
+
+    new_trial = []
+    for p in state.get("trial", []):
+        k = node_key(p)
+        if k in alive_keys:
+            p["alive_streak"] = p.get("alive_streak", 0) + 1
+            if p["alive_streak"] >= streak_need:
+                p.pop("alive_streak", None)
+                p.pop("first_seen", None)
+                promoted.append(p)
+            else:
+                new_trial.append(p)
+        # 死亡：直接剔除（不进任何池）
+
+    # 新面孔存活节点进观察池
+    known = {node_key(p) for p in new_in_use} | {node_key(p) for p in new_trial} | {node_key(p) for p in promoted}
+    today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+    for k, p in alive_keys.items():
+        if k not in known:
+            q = dict(p)
+            q.pop("_delay", None)
+            q["first_seen"] = today
+            q["alive_streak"] = 1
+            new_trial.append(q)
+
+    if promoted:
+        log(f"== 转正 {len(promoted)} 个观察池节点（连续存活 {streak_need} 轮）==")
+    log(f"== 两池更新: 正在使用 {len(new_in_use)}, 观察池 {len(new_trial)} ==")
+    state["in_use"], state["trial"] = new_in_use, new_trial
+    return new_in_use, new_trial
+
+
+def build_pool_clash(nodes, group_prefix):
+    names = [p["name"] for p in nodes]
+    cfg = {
+        "mixed-port": 7890,
+        "allow-lan": False,
+        "mode": "rule",
+        "log-level": "info",
+        "proxies": nodes,
+        "proxy-groups": [
+            {"name": "♻️ 自动选择", "type": "url-test", "url": DELAY_URL,
+             "interval": 300, "tolerance": 50, "proxies": names},
+            {"name": "🚇 节点选择", "type": "select", "proxies": ["♻️ 自动选择"] + names},
+        ],
+        "rules": ["GEOIP,CN,DIRECT", "MATCH,🚇 节点选择"],
+    }
+    return yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False)
+
+
 def main():
     os.makedirs(PUBLISH_DIR, exist_ok=True)
     os.makedirs(TMP_DIR, exist_ok=True)
+
+    # 0. 读两池状态
+    state = load_pool_state()
+    pool_nodes = [dict(p) for p in state.get("in_use", [])] + [dict(p) for p in state.get("trial", [])]
+    if pool_nodes:
+        log(f"== 两池现有节点: {len(pool_nodes)}（纳入本轮测速）==")
 
     # 1. 采集
     log("== 采集源 ==")
@@ -534,8 +616,8 @@ def main():
         else:
             log(f"  {r['name']}: 失败 {r['error']}")
 
-    # 2. 合并去重
-    all_proxies = [p for r in results for p in r["proxies"]]
+    # 2. 合并去重（来源节点 + 两池现有节点）
+    all_proxies = [p for r in results for p in r["proxies"]] + pool_nodes
     total_parsed = len(all_proxies)
     merged, dup = dedup(all_proxies)
     log(f"== 合并: 采集 {total_parsed}, 去重后 {len(merged)} (重复 {dup}) ==")
@@ -550,6 +632,9 @@ def main():
     log(f"== 存活 {len(alive)}/{len(merged)} ==")
     if alive:
         log(f"== 最快: {alive[0]['name']} {alive[0]['_delay']}ms ==")
+
+    # 3.5 两池更新（转正/剔除）
+    in_use, trial = update_pools(state, alive)
 
     # 4. 生成产物
     status = {
@@ -577,12 +662,41 @@ def main():
     with open(os.path.join(PUBLISH_DIR, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
 
+    # 4.5 两池订阅发布（正在使用 / 观察池 / 全量）
+    if in_use:
+        with open(os.path.join(PUBLISH_DIR, "clash-cn.yaml"), "w", encoding="utf-8") as f:
+            f.write(build_pool_clash(in_use, "in_use"))
+    if trial:
+        with open(os.path.join(PUBLISH_DIR, "clash-cn-trial.yaml"), "w", encoding="utf-8") as f:
+            f.write(build_pool_clash(trial, "trial"))
+    both = in_use + trial
+    if both:
+        with open(os.path.join(PUBLISH_DIR, "clash-cn-full.yaml"), "w", encoding="utf-8") as f:
+            f.write(build_pool_clash(both, "full"))
+        links = [l for l in (to_share_link(p) for p in both) if l]
+        with open(os.path.join(PUBLISH_DIR, "v2ray-cn-full.txt"), "w", encoding="utf-8") as f:
+            f.write(base64.b64encode("\n".join(links).encode()).decode())
+    status_full = {
+        "updated_at": status["updated_at"],
+        "pools": {"in_use": len(in_use), "trial": len(trial),
+                  "promotion_rule": "观察池节点连续3天(约24轮)复测存活自动转正进正在使用版；中途死亡直接剔除"},
+        "trial_nodes": [{"name": p["name"], "first_seen": p.get("first_seen"),
+                         "alive_streak": p.get("alive_streak")} for p in trial],
+        "top": status["top"],
+    }
+    with open(os.path.join(PUBLISH_DIR, "status-full.json"), "w", encoding="utf-8") as f:
+        json.dump(status_full, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(PUBLISH_DIR, "pool_state.json"), "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=1)
+
     # 5. 结果
     with open(os.path.join(TMP_DIR, "evidence.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
     if not alive:
         log("!! 存活节点为 0，不发布订阅，任务失败以保留上次有效订阅")
         sys.exit(1)
+    if not in_use:
+        log("!! 正在使用池为空，检查两池状态是否异常")
     log("== 完成 ==")
 
 
