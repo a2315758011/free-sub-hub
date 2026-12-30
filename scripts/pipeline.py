@@ -58,6 +58,8 @@ CN_DIRECT_DOMAINS = [
     "pinduoduo.com", "yangkeduo.com", "vip.com", "suning.com",
     "xueqiu.com", "eastmoney.com", "10jqka.com.cn",
     "10086.cn", "10010.com", "189.cn", "gov.cn",
+    "feishu.cn", "feishucdn.com", "larksuite-cdn.net",
+    "alipayobjects.com", "dingtalk.com",
 ]
 
 
