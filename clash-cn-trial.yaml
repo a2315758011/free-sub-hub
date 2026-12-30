@@ -22,71 +22,13 @@ proxies:
   tls: true
   _delay: 105
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-  _delay: 239
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-  _delay: 242
-- name: '[looomix] SS-1341'
-  type: ss
-  server: 8.209.196.11
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  _delay: 250
-- name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-  _delay: 361
-- encryption: none
-  http-opts:
-    headers:
-      Host:
-      - newde2.setmedia.ir
-    path:
-    - /digikala
-  name: '[ermaozi] 🇩🇪DE_2|4.0MB/s'
-  network: http
-  port: 8080
-  server: 178.83.46.80
-  type: vless
-  udp: true
-  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-  xudp: true
-  _delay: 437
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇮🇹 意大利 | ITA #5'
+  name: '[ermaozi] 🇮🇹 意大利 | ITA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.74
+  server: 202.50.253.83
   type: ss
   udp: true
-  _delay: 566
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇮🇹 意大利 | ITA #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.56
-  type: ss
-  udp: true
-  _delay: 574
+  _delay: 695
 - alterId: 0
   cipher: auto
   name: '[ermaozi] 🇮🇹 意大利 | ITA 8'
@@ -99,51 +41,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   _delay: 687
-- name: '[looomix] 🇮🇹 IT-Vmess-799'
-  type: vmess
-  server: 185.164.175.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  _delay: 690
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇮🇹 意大利 | ITA #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.83
-  type: ss
-  udp: true
-  _delay: 695
-- name: '[looomix] Vless-1462'
-  type: vless
-  server: 38.86.135.127
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  _delay: 699
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇮🇹 意大利 | ITA 11'
-  port: 11371
-  server: 202.50.253.78
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 760
 - name: '[looomix] 🇷🇺 RU-Vless-771'
   type: vless
   server: 178.20.46.61
@@ -158,6 +55,40 @@ proxies:
     public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
     short-id: be6f7f3b9e3a816c
   _delay: 811
+- name: '[looomix] 🇮🇹 IT-Vmess-799'
+  type: vmess
+  server: 185.164.175.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  _delay: 690
+- alterId: 0
+  cipher: auto
+  name: '[learnLi] US ğŸ‡ºğŸ‡¸ | @Raydikalx | EF40FE'
+  network: tcp
+  port: 1270
+  server: 67.220.74.148
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  _delay: 1416
+- name: '[ermaozi] 🇩🇪 德国 | DEU 6'
+  server: s.vnexjet.ir
+  port: 9443
+  type: vless
+  uuid: VnexVpn
+  tls: true
+  servername: s.vnexjet.ir
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+  _delay: 1317
 - name: '[ermaozi] 🇩🇪 德国 | DEU 14'
   server: r7.pythonmakemigreat.wiki
   port: 8443
@@ -179,30 +110,6 @@ proxies:
   _delay: 826
 - alterId: 0
   cipher: auto
-  name: '[ermaozi] 🇮🇹 意大利 | ITA 7'
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 830
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇩🇪 德国 | DEU 11'
-  port: 1270
-  server: 64.204.147.62
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 840
-- alterId: 0
-  cipher: auto
   name: '[ermaozi] 🇮🇹 意大利 | ITA #10'
   network: tcp
   port: 11371
@@ -215,20 +122,48 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   _delay: 882
-- name: '[haiwanai] 🇮🇹 意大利 10'
-  type: vless
-  server: 202.50.253.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇮🇹 意大利 | ITA 7'
+  port: 11371
+  server: 202.50.253.60
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  _delay: 830
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇩🇪 德国 | DEU 7'
+  port: 1270
+  server: 151.242.31.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  _delay: 943
+- type: vmess
+  name: '[yuge] 🇯🇵_日本_youtube@资源分享师_18'
+  server: jp1.spread-dev.com
+  port: 9443
+  uuid: 67e61483-73a1-404f-b52a-0879985e92a5
+  cipher: auto
+  alterId: 0
   udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-  _delay: 887
+  servername: jp1.spread-dev.com
+  sni: jp1.spread-dev.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /18dbbfa4a/
+    headers:
+      Host: jp1.spread-dev.com
+  _delay: 4729
 - name: '[ermaozi] 🇩🇪 德国 | DEU 15'
   server: r9.pythonmakemigreat.wiki
   port: 8443
@@ -247,33 +182,6 @@ proxies:
     x-padding-bytes: 100-500
   udp: true
   _delay: 941
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇩🇪 德国 | DEU 7'
-  port: 1270
-  server: 151.242.31.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 943
-- name: '[ermaozi] 🇮🇹 意大利 | ITA 3'
-  server: 202.50.253.79
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-  _delay: 1014
 - client-fingerprint: chrome
   encryption: none
   name: '[ermaozi] 🇸🇪SE_1|3.4MB/s'
@@ -291,80 +199,27 @@ proxies:
     path: /api/sync/v3
   xudp: true
   _delay: 1208
-- name: '[looomix] 🇯🇵 JP-SS-1367'
-  type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  _delay: 1260
-- name: '[zhuhai] US - zhuhai.uk'
+- name: '[ermaozi] 🇳🇱 荷兰 | NLD 7'
+  server: binambinambinam2027.captain-na.com
+  port: 28206
   type: vless
-  server: 190.93.245.102
-  port: 443
-  uuid: 448315de-a8f9-40f1-af49-d62237101c32
+  uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
   tls: true
-  servername: s4.subs.ccwu.cc
-  skip-cert-verify: true
+  reality-opts:
+    public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
+    short-id: e4dc6b92cfba9bb9
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2048
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
     headers:
-      Host: s4.subs.ccwu.cc
-  _delay: 1279
-- name: '[ermaozi] 🇩🇪 德国 | DEU 6'
-  server: s.vnexjet.ir
-  port: 9443
-  type: vless
-  uuid: VnexVpn
-  tls: true
-  servername: s.vnexjet.ir
-  client-fingerprint: chrome
-  network: tcp
+      Host:
+      - www.cloudflare.com
   udp: true
-  _delay: 1317
-- name: '[looomix] 🇷🇺 RU-Vless-1025'
-  type: vless
-  server: 188.225.62.37
-  port: 443
-  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
-  udp: true
-  tls: true
-  servername: xcterm.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: xcterm.de
-  _delay: 1317
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-  _delay: 1375
-- name: '[looomix] 🇯🇵 JP-SS-1349'
-  type: ss
-  server: 8.209.249.205
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  _delay: 1415
-- alterId: 0
-  cipher: auto
-  name: '[learnLi] US ğŸ‡ºğŸ‡¸ | @Raydikalx | EF40FE'
-  network: tcp
-  port: 1270
-  server: 67.220.74.148
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 1416
+  _delay: 2290
 - name: '[looomix] 🇺🇸 US-SS-1033'
   type: ss
   server: 38.86.135.127
@@ -387,27 +242,6 @@ proxies:
     public-key: HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY
     short-id: 089727d3
   _delay: 1824
-- name: '[ermaozi] 🇳🇱 荷兰 | NLD 7'
-  server: binambinambinam2027.captain-na.com
-  port: 28206
-  type: vless
-  uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
-  tls: true
-  reality-opts:
-    public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
-    short-id: e4dc6b92cfba9bb9
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - www.cloudflare.com
-  udp: true
-  _delay: 2290
 - name: '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   server: cdn.playremote.stream
   port: 443
@@ -441,38 +275,6 @@ proxies:
   network: tcp
   udp: true
   _delay: 2809
-- name: '[zhuhai] KR - zhuhai.uk 02'
-  type: vless
-  server: 104.21.72.148
-  port: 443
-  uuid: f975886f-e0e5-4b19-8c2d-e837be502d1a
-  tls: true
-  servername: app1.xive.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws-d3612bae
-    headers:
-      Host: app1.xive.org
-  _delay: 3669
-- type: vmess
-  name: '[yuge] 🇯🇵_日本_youtube@资源分享师_18'
-  server: jp1.spread-dev.com
-  port: 9443
-  uuid: 67e61483-73a1-404f-b52a-0879985e92a5
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: jp1.spread-dev.com
-  sni: jp1.spread-dev.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /18dbbfa4a/
-    headers:
-      Host: jp1.spread-dev.com
-  _delay: 4729
 proxy-groups:
 - name: 🔥 最新
   type: select
@@ -480,85 +282,50 @@ proxy-groups:
   - ♻️ 自动选择
   - '[looomix] Trojan-022'
   - '[looomix] 🇨🇳 CN-Trojan-019'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - '[looomix] SS-1341'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[ermaozi] 🇩🇪DE_2|4.0MB/s'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #5'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #4'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 8'
-  - '[looomix] 🇮🇹 IT-Vmess-799'
   - '[ermaozi] 🇮🇹 意大利 | ITA #3'
-  - '[looomix] Vless-1462'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 11'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 8'
   - '[looomix] 🇷🇺 RU-Vless-771'
-  - '[ermaozi] 🇩🇪 德国 | DEU 14'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
-  - '[ermaozi] 🇩🇪 德国 | DEU 11'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  - '[haiwanai] 🇮🇹 意大利 10'
-  - '[ermaozi] 🇩🇪 德国 | DEU 15'
-  - '[ermaozi] 🇩🇪 德国 | DEU 7'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 3'
-  - '[ermaozi] 🇸🇪SE_1|3.4MB/s'
-  - '[looomix] 🇯🇵 JP-SS-1367'
-  - '[zhuhai] US - zhuhai.uk'
-  - '[ermaozi] 🇩🇪 德国 | DEU 6'
-  - '[looomix] 🇷🇺 RU-Vless-1025'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - '[looomix] 🇯🇵 JP-SS-1349'
+  - '[looomix] 🇮🇹 IT-Vmess-799'
   - '[learnLi] US ğŸ‡ºğŸ‡¸ | @Raydikalx | EF40FE'
+  - '[ermaozi] 🇩🇪 德国 | DEU 6'
+  - '[ermaozi] 🇩🇪 德国 | DEU 14'
+  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
+  - '[ermaozi] 🇩🇪 德国 | DEU 7'
+  - '[yuge] 🇯🇵_日本_youtube@资源分享师_18'
+  - '[ermaozi] 🇩🇪 德国 | DEU 15'
+  - '[ermaozi] 🇸🇪SE_1|3.4MB/s'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 7'
   - '[looomix] 🇺🇸 US-SS-1033'
   - '[looomix] Vless-2308'
-  - '[ermaozi] 🇳🇱 荷兰 | NLD 7'
   - '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   - '[ermaozi] 🇦🇿 AZ_45'
-  - '[zhuhai] KR - zhuhai.uk 02'
-  - '[yuge] 🇯🇵_日本_youtube@资源分享师_18'
 - name: ♻️ 自动选择
   type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
   proxies: &id001
   - '[looomix] Trojan-022'
   - '[looomix] 🇨🇳 CN-Trojan-019'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - '[looomix] SS-1341'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[ermaozi] 🇩🇪DE_2|4.0MB/s'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #5'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #4'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 8'
-  - '[looomix] 🇮🇹 IT-Vmess-799'
   - '[ermaozi] 🇮🇹 意大利 | ITA #3'
-  - '[looomix] Vless-1462'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 11'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 8'
   - '[looomix] 🇷🇺 RU-Vless-771'
-  - '[ermaozi] 🇩🇪 德国 | DEU 14'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
-  - '[ermaozi] 🇩🇪 德国 | DEU 11'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  - '[haiwanai] 🇮🇹 意大利 10'
-  - '[ermaozi] 🇩🇪 德国 | DEU 15'
-  - '[ermaozi] 🇩🇪 德国 | DEU 7'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 3'
-  - '[ermaozi] 🇸🇪SE_1|3.4MB/s'
-  - '[looomix] 🇯🇵 JP-SS-1367'
-  - '[zhuhai] US - zhuhai.uk'
-  - '[ermaozi] 🇩🇪 德国 | DEU 6'
-  - '[looomix] 🇷🇺 RU-Vless-1025'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - '[looomix] 🇯🇵 JP-SS-1349'
+  - '[looomix] 🇮🇹 IT-Vmess-799'
   - '[learnLi] US ğŸ‡ºğŸ‡¸ | @Raydikalx | EF40FE'
+  - '[ermaozi] 🇩🇪 德国 | DEU 6'
+  - '[ermaozi] 🇩🇪 德国 | DEU 14'
+  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
+  - '[ermaozi] 🇩🇪 德国 | DEU 7'
+  - '[yuge] 🇯🇵_日本_youtube@资源分享师_18'
+  - '[ermaozi] 🇩🇪 德国 | DEU 15'
+  - '[ermaozi] 🇸🇪SE_1|3.4MB/s'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 7'
   - '[looomix] 🇺🇸 US-SS-1033'
   - '[looomix] Vless-2308'
-  - '[ermaozi] 🇳🇱 荷兰 | NLD 7'
   - '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   - '[ermaozi] 🇦🇿 AZ_45'
-  - '[zhuhai] KR - zhuhai.uk 02'
-  - '[yuge] 🇯🇵_日本_youtube@资源分享师_18'
-  url: http://www.gstatic.com/generate_204
-  interval: 300
 - name: 🚇 节点选择
   type: select
   proxies: *id001
