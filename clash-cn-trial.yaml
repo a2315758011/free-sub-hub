@@ -58,18 +58,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   _delay: 830
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇮🇹 意大利 | ITA 8'
-  port: 1270
-  server: 185.164.175.80
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 687
 - name: '[looomix] Trojan-022'
   type: trojan
   server: tyy129.magiclampcloud.com
@@ -113,54 +101,32 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   _delay: 690
-- name: '[looomix] 🇷🇺 RU-Vless-771'
-  type: vless
-  server: 178.20.46.61
-  port: 2053
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: spbu.ru
-  client-fingerprint: qq
-  reality-opts:
-    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
-    short-id: be6f7f3b9e3a816c
-  _delay: 811
 proxy-groups:
-- name: 🔥 最新
-  type: select
-  proxies:
-  - ♻️ 自动选择
-  - '[ermaozi] 🇩🇪 德国 | DEU 15'
-  - '[ermaozi] 🇩🇪 德国 | DEU 6'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 8'
-  - '[looomix] Trojan-022'
-  - '[looomix] Vless-2308'
-  - '[looomix] 🇨🇳 CN-Trojan-019'
-  - '[looomix] 🇮🇹 IT-Vmess-799'
-  - '[looomix] 🇷🇺 RU-Vless-771'
-- name: ♻️ 自动选择
+- name: ✅ 测试通过
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
-  proxies: &id001
+  proxies:
+  - '[looomix] Trojan-022'
+  - '[looomix] 🇮🇹 IT-Vmess-799'
+  - '[looomix] 🇨🇳 CN-Trojan-019'
+  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
+  - '[looomix] Vless-2308'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
   - '[ermaozi] 🇩🇪 德国 | DEU 15'
   - '[ermaozi] 🇩🇪 德国 | DEU 6'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 8'
-  - '[looomix] Trojan-022'
-  - '[looomix] Vless-2308'
-  - '[looomix] 🇨🇳 CN-Trojan-019'
-  - '[looomix] 🇮🇹 IT-Vmess-799'
-  - '[looomix] 🇷🇺 RU-Vless-771'
-- name: 🚇 节点选择
+- name: 🔀 手动选择
   type: select
-  proxies: *id001
+  proxies:
+  - ✅ 测试通过
+  - '[looomix] Trojan-022'
+  - '[looomix] 🇮🇹 IT-Vmess-799'
+  - '[looomix] 🇨🇳 CN-Trojan-019'
+  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
+  - '[looomix] Vless-2308'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
+  - '[ermaozi] 🇩🇪 德国 | DEU 15'
+  - '[ermaozi] 🇩🇪 德国 | DEU 6'
 rules:
-- GEOIP,CN,DIRECT
-- MATCH,🚇 节点选择
+- MATCH,🔀 手动选择
