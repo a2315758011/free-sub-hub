@@ -1,90 +1,90 @@
 {
- "updated_at": "2026-12-30T17:33:38+08:00",
+ "updated_at": "2026-12-30T20:37:46+08:00",
  "network": "CN-Shanghai",
- "total": 57,
- "alive": 57,
- "stable_alive": 49,
- "trial_alive": 8,
+ "total": 53,
+ "alive": 53,
+ "stable_alive": 46,
+ "trial_alive": 7,
  "top": [
   {
    "name": "[looomix] Trojan-022",
-   "delay_ms": 110
-  },
-  {
-   "name": "[zhuhai]CN - zhuhai.uk",
-   "delay_ms": 173
-  },
-  {
-   "name": "[ermaozi] 🇮🇳 印度 | IND #1",
-   "delay_ms": 418
-  },
-  {
-   "name": "[原]美国5|@ripaojiedian",
-   "delay_ms": 586
-  },
-  {
-   "name": "[looomix] 🇮🇹 IT-Vmess-799",
-   "delay_ms": 683
+   "delay_ms": 133
   },
   {
    "name": "[looomix] 🇨🇳 CN-Trojan-019",
-   "delay_ms": 684
+   "delay_ms": 146
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (5)",
-   "delay_ms": 784
+   "name": "[zhuhai]CN - zhuhai.uk",
+   "delay_ms": 221
   },
   {
-   "name": "[zhuhai]NL - zhuhai.uk 04",
-   "delay_ms": 831
+   "name": "[原]美国5|@ripaojiedian",
+   "delay_ms": 402
   },
   {
-   "name": "[原]🇪🇪 爱沙尼亚 | EST",
-   "delay_ms": 837
+   "name": "[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c08c]",
+   "delay_ms": 906
   },
   {
-   "name": "[zhuhai]NL - zhuhai.uk 03",
-   "delay_ms": 845
-  },
-  {
-   "name": "[barabama]🇺🇸US_133|1.5MB/s|K001-260618 [e570d33fa903]",
-   "delay_ms": 878
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (10)",
-   "delay_ms": 878
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (8)",
-   "delay_ms": 883
-  },
-  {
-   "name": "[barabama]🇺🇸US_260|9.1MB/s|R002-260618 [28f82e61f675]",
-   "delay_ms": 887
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA 7",
+   "delay_ms": 913
   },
   {
    "name": "[ermaozi] 🇮🇹 意大利 | ITA #10",
-   "delay_ms": 887
+   "delay_ms": 915
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (11)",
-   "delay_ms": 890
+   "name": "[barabama]🇺🇸US_178|6.3MB/s|R002-260618 [e50d3013ea8a]",
+   "delay_ms": 951
   },
   {
    "name": "[barabama]🇺🇸US_370|5.1MB/s|R002-260618 [39054f90cbcc]",
-   "delay_ms": 892
+   "delay_ms": 951
   },
   {
-   "name": "[looomix] Vless-2308",
-   "delay_ms": 908
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (8)",
+   "delay_ms": 954
   },
   {
-   "name": "[barabama]🇺🇸US_371|9.5MB/s|R002-260618 [2031b741041b]",
-   "delay_ms": 909
+   "name": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]",
+   "delay_ms": 964
   },
   {
-   "name": "[barabama]🇺🇸US_10|9.8MB/s|R002-260618 [1022c1ec0de5]",
-   "delay_ms": 944
+   "name": "[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705838]",
+   "delay_ms": 987
+  },
+  {
+   "name": "[barabama]🇺🇸US_133|1.5MB/s|K001-260618 [e570d33fa903]",
+   "delay_ms": 1015
+  },
+  {
+   "name": "[barabama]🇺🇸US_53|9.9MB/s|R002-260618 [64978f0d8d4f]",
+   "delay_ms": 1024
+  },
+  {
+   "name": "[solispirit]🔥Join+Telegram:@Farah_VPN🟣#2147",
+   "delay_ms": 1075
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (5)",
+   "delay_ms": 1077
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (11)",
+   "delay_ms": 1112
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (2)",
+   "delay_ms": 1180
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (17)",
+   "delay_ms": 1190
+  },
+  {
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (4)",
+   "delay_ms": 1293
   }
  ]
 }
