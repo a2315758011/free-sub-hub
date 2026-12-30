@@ -275,6 +275,15 @@ proxies:
   network: tcp
   udp: true
   _delay: 2809
+- name: '[毒舌] vmess-v2ray.cool'
+  type: vmess
+  server: v2ray.cool
+  port: 10086
+  uuid: a3482e88-686a-4a58-8126-99c9df64b7bf
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 proxy-groups:
 - name: 🔥 最新
   type: select
@@ -300,6 +309,7 @@ proxy-groups:
   - '[looomix] Vless-2308'
   - '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   - '[ermaozi] 🇦🇿 AZ_45'
+  - '[毒舌] vmess-v2ray.cool'
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -326,6 +336,8 @@ proxy-groups:
   - '[looomix] Vless-2308'
   - '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   - '[ermaozi] 🇦🇿 AZ_45'
+  - '[毒舌] vmess-v2ray.cool'
+  - '[毒舌] vmess-v2ray.cool'
 - name: 🚇 节点选择
   type: select
   proxies: *id001
