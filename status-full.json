@@ -1,88 +1,170 @@
 {
- "updated_at": "2026-12-30T08:42:13+08:00",
- "network": "CN-Shanghai",
- "total": 48,
- "alive": 48,
- "top": [
+ "updated_at": "2026-12-30 10:50",
+ "total_tested": 12194,
+ "alive": 89,
+ "alive_by_prefix": {
+  "[looomix]": 12,
+  "[ermaozi]": 23,
+  "(现有)": 4,
+  "[zhuhai]CN": 1,
+  "[barabama]🇺🇸_US_美国_IPV4": 14,
+  "[barabama]🇺🇸US_229|7.1MB/s|R002-260618": 1,
+  "[haiwanai]": 1,
+  "[barabama]🇺🇸US_53|9.9MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_370|5.1MB/s|R002-260618": 1,
+  "[xyfqzy]": 1,
+  "[barabama]🇺🇸US_444|8.0MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_133|1.5MB/s|K001-260618": 1,
+  "[barabama]🇺🇸US_52|4.1MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_371|9.5MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_147|4.3MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_260|9.1MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_178|6.3MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_334|8.3MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_420|6.2MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_45|604KB/s|B007-260618": 1,
+  "[barabama]🇺🇸US_185|8.4MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_1526|6.7MB/s|P002-260618": 1,
+  "[barabama]🇺🇸US_10|9.8MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_403|10.3MB/s|R002-260618": 1,
+  "[barabama]🇺🇸US_422|10.3MB/s|R002-260618": 1,
+  "[barabama]🇲🇽MX_2|753KB/s|K001-260618": 1,
+  "[barabama]🇺🇸US_1993|533KB/s|R002-260618": 1,
+  "[zhuhai]": 2,
+  "[learnLi]": 1,
+  "[barabama]🇺🇸US_2304|8.0MB/s|R002-260618": 1,
+  "[zhuhai]NL": 2,
+  "[barabama]🇺🇸US_176|7.1MB/s|R002-260618": 1,
+  "[735]🇫🇷": 1,
+  "[barabama]🇺🇸US_181|8.7MB/s|R002-260618": 1,
+  "[barabama]🇲🇽MX_1|840KB/s|K001-260618": 1,
+  "[barabama]🇺🇸US_48|8.8MB/s|R002-260618": 1,
+  "[原]🇪🇪": 1,
+  "[yuge]": 1
+ },
+ "top20": [
   {
-   "name": "[zhuhai]CN - zhuhai.uk",
-   "delay_ms": 137
+   "name": "[looomix] Trojan-022",
+   "delay_ms": 97,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "name": "[looomix] 🇨🇳 CN-Trojan-019",
+   "delay_ms": 105,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "name": "[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12",
+   "delay_ms": 239,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "name": "[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #6",
+   "delay_ms": 242,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "name": "[looomix] SS-1341",
+   "delay_ms": 250,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "name": "[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-2...",
+   "delay_ms": 361,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
    "name": "[原]美国5|@ripaojiedian",
-   "delay_ms": 418
+   "delay_ms": 395,
+   "pool": "in_use"
   },
   {
-   "name": "[zhuhai]NL - zhuhai.uk 04",
-   "delay_ms": 839
+   "name": "[zhuhai]CN - zhuhai.uk",
+   "delay_ms": 405,
+   "pool": "in_use"
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (4)",
-   "delay_ms": 850
+   "name": "[ermaozi] 🇩🇪DE_2|4.0MB/s",
+   "delay_ms": 437,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (10)",
-   "delay_ms": 853
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA #5",
+   "delay_ms": 566,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸US_1526|6.7MB/s|P002-260618 [74cc55d252c8]",
-   "delay_ms": 878
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA #4",
+   "delay_ms": 574,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]",
-   "delay_ms": 881
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA 8",
+   "delay_ms": 687,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (2)",
-   "delay_ms": 885
+   "name": "[looomix] 🇮🇹 IT-Vmess-799",
+   "delay_ms": 690,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸US_229|7.1MB/s|R002-260618 [2de002ba6865]",
-   "delay_ms": 886
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA #3",
+   "delay_ms": 695,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (8)",
-   "delay_ms": 905
+   "name": "[looomix] Vless-1462",
+   "delay_ms": 699,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (12)",
-   "delay_ms": 906
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA 11",
+   "delay_ms": 760,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]",
-   "delay_ms": 908
+   "name": "[looomix] 🇷🇺 RU-Vless-771",
+   "delay_ms": 811,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (5)",
-   "delay_ms": 917
+   "name": "[barabama]🇺🇸_US_美国_IPV4 (3)",
+   "delay_ms": 817,
+   "pool": "in_use"
   },
   {
-   "name": "[barabama]🇺🇸US_260|9.1MB/s|R002-260618 [28f82e61f675]",
-   "delay_ms": 919
+   "name": "[ermaozi] 🇩🇪 德国 | DEU 14",
+   "delay_ms": 826,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   },
   {
-   "name": "[barabama]🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]",
-   "delay_ms": 931
-  },
-  {
-   "name": "[barabama]🇺🇸_US_美国_IPV4 (18)",
-   "delay_ms": 932
-  },
-  {
-   "name": "[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705838]",
-   "delay_ms": 935
-  },
-  {
-   "name": "[barabama]🇺🇸US_181|8.7MB/s|R002-260618 [1c19c597dcef]",
-   "delay_ms": 945
-  },
-  {
-   "name": "[barabama]🇺🇸US_371|9.5MB/s|R002-260618 [2031b741041b]",
-   "delay_ms": 948
-  },
-  {
-   "name": "[barabama]🇺🇸US_444|8.0MB/s|R002-260618 [bb440755d999]",
-   "delay_ms": 953
+   "name": "[ermaozi] 🇮🇹 意大利 | ITA 7",
+   "delay_ms": 830,
+   "pool": "trial",
+   "first_seen": "2026-12-30"
   }
- ]
+ ],
+ "pools": {
+  "in_use": 51,
+  "trial": 38,
+  "trial_first_seen": "2026-12-30",
+  "promotion_rule": "观察池连续3天(约24轮)复测存活自动转正进正在使用版"
+ }
 }
