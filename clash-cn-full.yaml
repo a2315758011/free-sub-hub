@@ -367,15 +367,6 @@ proxies:
   username: 'null'
   udp: true
   _delay: 1085
-- name: '[barabama]🇺🇸US_1526|6.7MB/s|P002-260618 [74cc55d252c8]'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  _delay: 1089
 - name: '[barabama]🇺🇸US_10|9.8MB/s|R002-260618 [1022c1ec0de5]'
   port: 9002
   server: 138.199.35.201
@@ -464,15 +455,6 @@ proxies:
   username: UBXich0K
   udp: true
   _delay: 1168
-- name: '[barabama]🇺🇸US_1993|533KB/s|R002-260618 [03d2978930c1]'
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  _delay: 1178
 - name: '[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c08c]'
   password: 'null'
   port: 9002
@@ -499,15 +481,6 @@ proxies:
     headers:
       Host: rockdash113.argonaft2.online
   _delay: 1515
-- name: '[zhuhai]NL - zhuhai.uk 03'
-  type: http
-  server: 51.159.225.196
-  port: 23856
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  _delay: 1564
 - name: '[barabama]🇺🇸US_176|7.1MB/s|R002-260618 [8adea5513ae3]'
   password: ''
   port: 9002
@@ -520,21 +493,6 @@ proxies:
   username: ''
   x-toolall-mihomo: true
   _delay: 1610
-- type: hysteria
-  name: '[barabama]🇺🇸_US_美国_IPV4 (14)'
-  server: 204.202.24.21
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-  _delay: 1620
 - name: '[looomix] Vless-2308'
   type: vless
   server: anycast-download.msemse.ru
@@ -561,31 +519,6 @@ proxies:
   alpn:
   - h3
   _delay: 1838
-- name: '[barabama]🇺🇸US_181|8.7MB/s|R002-260618 [1c19c597dcef]'
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  sni: 138.199.35.196
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  _delay: 1954
-- type: hysteria
-  name: '[barabama]🇫🇷_FR_法国_IPV4'
-  server: 62.210.70.191
-  port: 33221
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-  _delay: 2184
 - name: '[barabama]🇲🇽MX_1|840KB/s|K001-260618 [2b33d64efd58]'
   password: VvUAFi2E
   port: 62000
@@ -596,21 +529,6 @@ proxies:
   username: UBXich0K
   udp: true
   _delay: 2246
-- type: hysteria
-  name: '[barabama]🇺🇸_US_美国_IPV4 (13)'
-  server: 204.202.24.22
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-  _delay: 2405
 - name: '[barabama]🇺🇸US_48|8.8MB/s|R002-260618 [e9d3f0ff1971]'
   port: 9002
   server: 138.199.35.205
@@ -663,7 +581,6 @@ proxy-groups:
   - '[barabama]🇺🇸US_45|604KB/s|B007-260618 [0ca2e846499b]'
   - '[barabama]🇺🇸_US_美国_IPV4 (4)'
   - '[barabama]🇺🇸US_185|8.4MB/s|R002-260618 [6e8a0676eb8f]'
-  - '[barabama]🇺🇸US_1526|6.7MB/s|P002-260618 [74cc55d252c8]'
   - '[barabama]🇺🇸US_10|9.8MB/s|R002-260618 [1022c1ec0de5]'
   - '[barabama]🇺🇸US_403|10.3MB/s|R002-260618 [54beab705838]'
   - '[barabama]🇺🇸_US_美国_IPV4 (8)'
@@ -671,18 +588,12 @@ proxy-groups:
   - '[barabama]🇺🇸_US_美国_IPV4 (2)'
   - '[barabama]🇺🇸_US_美国_IPV4 (17)'
   - '[barabama]🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]'
-  - '[barabama]🇺🇸US_1993|533KB/s|R002-260618 [03d2978930c1]'
   - '[barabama]🇺🇸US_2304|8.0MB/s|R002-260618 [b7b2d2d4c08c]'
   - '[solispirit]🔥Join+Telegram:@Farah_VPN🟣#2147'
-  - '[zhuhai]NL - zhuhai.uk 03'
   - '[barabama]🇺🇸US_176|7.1MB/s|R002-260618 [8adea5513ae3]'
-  - '[barabama]🇺🇸_US_美国_IPV4 (14)'
   - '[looomix] Vless-2308'
   - '[735]🇫🇷 法国 | HYSTERIA | 001'
-  - '[barabama]🇺🇸US_181|8.7MB/s|R002-260618 [1c19c597dcef]'
-  - '[barabama]🇫🇷_FR_法国_IPV4'
   - '[barabama]🇲🇽MX_1|840KB/s|K001-260618 [2b33d64efd58]'
-  - '[barabama]🇺🇸_US_美国_IPV4 (13)'
   - '[barabama]🇺🇸US_48|8.8MB/s|R002-260618 [e9d3f0ff1971]'
   - '[zhuhai]NL - zhuhai.uk 04'
 - name: 🚇 节点选择
