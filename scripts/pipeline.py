@@ -473,7 +473,9 @@ def build_publish_clash(alive):
              "interval": 300, "tolerance": 50, "proxies": names},
             {"name": "🔀 手动选择", "type": "select", "proxies": ["✅ 测试通过"] + names},
         ],
-        "rules": ["MATCH,🔀 手动选择"],
+        "rules": ["IP-CIDR,192.168.0.0/16,DIRECT,no-resolve", "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+                  "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve", "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+                  "IP-CIDR,::1/128,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🔀 手动选择"],
     }
     return yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False)
 
@@ -592,7 +594,9 @@ def build_pool_clash(nodes, group_prefix):
              "interval": 300, "tolerance": 50, "proxies": names},
             {"name": "🚇 节点选择", "type": "select", "proxies": ["♻️ 自动选择"] + names},
         ],
-        "rules": ["GEOIP,CN,DIRECT", "MATCH,🚇 节点选择"],
+        "rules": ["IP-CIDR,192.168.0.0/16,DIRECT,no-resolve", "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+                  "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve", "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+                  "IP-CIDR,::1/128,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🚇 节点选择"],
     }
     return yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False)
 
