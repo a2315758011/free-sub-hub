@@ -883,6 +883,15 @@ proxies:
   down: '100'
   auth-str: dongtaiwang.com
   _delay: 3334
+- name: '[毒舌] vmess-v2ray.cool'
+  type: vmess
+  server: v2ray.cool
+  port: 10086
+  uuid: a3482e88-686a-4a58-8126-99c9df64b7bf
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 proxy-groups:
 - name: ✅ 测试通过
   type: url-test
@@ -959,6 +968,7 @@ proxy-groups:
   - '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   - '[ermaozi] 🇦🇿 AZ_45'
   - '[barabama]🇺🇸_US_美国_IPV4 (15)'
+  - '[毒舌] vmess-v2ray.cool'
 - name: 🔀 手动选择
   type: select
   proxies:
@@ -1032,6 +1042,7 @@ proxy-groups:
   - '[ermaozi] 🇷🇺 俄罗斯 | RUS'
   - '[ermaozi] 🇦🇿 AZ_45'
   - '[barabama]🇺🇸_US_美国_IPV4 (15)'
+  - '[毒舌] vmess-v2ray.cool'
 rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
