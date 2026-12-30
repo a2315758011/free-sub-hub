@@ -31,6 +31,35 @@ SOURCES = [
 
 SUPPORTED_TYPES = {"ss", "vmess", "vless", "trojan", "hysteria2"}
 
+# 订阅分流规则：国内域名/IP 直连，其余走代理（老内核兼容，不用 GEOSITE）
+DNS_CFG = {
+    "enable": True,
+    "ipv6": False,
+    "nameserver": ["223.5.5.5", "119.29.29.29"],
+    "fallback": ["8.8.8.8", "1.1.1.1"],
+}
+CN_DIRECT_DOMAINS = [
+    "cn", "5yu.fun",
+    "baidu.com", "bdstatic.com", "bdimg.com", "bcebos.com",
+    "qq.com", "gtimg.cn", "qpic.cn",
+    "taobao.com", "tmall.com", "tbcdn.cn", "alipay.com", "alicdn.com",
+    "aliyun.com", "aliyuncs.com", "amap.com",
+    "jd.com", "360buyimg.com", "jdl.com",
+    "360.cn", "so.com", "qihoo.com", "sohu.com", "itc.cn",
+    "bilibili.com", "biliapi.net", "bilivideo.com", "hdslb.com",
+    "zhihu.com", "zhimg.com",
+    "douyin.com", "douyinpic.com", "douyinvod.com", "toutiao.com",
+    "pstatp.com", "byteimg.com", "bytedance.com",
+    "meituan.com", "meituan.net", "dianping.com",
+    "mi.com", "xiaomi.com", "miui.com",
+    "weibo.com", "weibo.cn", "sina.com.cn", "sinaimg.cn",
+    "163.com", "126.net", "netease.com", "kugou.com", "kuwo.cn",
+    "qunar.com", "ctrip.com", "12306.cn",
+    "pinduoduo.com", "yangkeduo.com", "vip.com", "suning.com",
+    "xueqiu.com", "eastmoney.com", "10jqka.com.cn",
+    "10086.cn", "10010.com", "189.cn", "gov.cn",
+]
+
 
 def log(msg):
     print(msg, flush=True)
@@ -475,7 +504,10 @@ def build_publish_clash(alive):
         ],
         "rules": ["IP-CIDR,192.168.0.0/16,DIRECT,no-resolve", "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
                   "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve", "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
-                  "IP-CIDR,::1/128,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🔀 手动选择"],
+                  "IP-CIDR,::1/128,DIRECT,no-resolve"]
+                 + [f"DOMAIN-SUFFIX,{d},DIRECT" for d in CN_DIRECT_DOMAINS]
+                 + ["GEOIP,CN,DIRECT", "MATCH,🔀 手动选择"],
+        "dns": DNS_CFG,
     }
     return yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False)
 
@@ -596,7 +628,10 @@ def build_pool_clash(nodes, group_prefix):
         ],
         "rules": ["IP-CIDR,192.168.0.0/16,DIRECT,no-resolve", "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
                   "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve", "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
-                  "IP-CIDR,::1/128,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🚇 节点选择"],
+                  "IP-CIDR,::1/128,DIRECT,no-resolve"]
+                 + [f"DOMAIN-SUFFIX,{d},DIRECT" for d in CN_DIRECT_DOMAINS]
+                 + ["GEOIP,CN,DIRECT", "MATCH,🚇 节点选择"],
+        "dns": DNS_CFG,
     }
     return yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False)
 
