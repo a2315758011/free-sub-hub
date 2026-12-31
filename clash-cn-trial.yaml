@@ -12,7 +12,7 @@ proxies:
   tls: true
   servername: tyy129.magiclampcloud.com
   skip-cert-verify: true
-  _delay: 96
+  _delay: 92
 - name: '[looomix] 🇨🇳 CN-Trojan-019'
   type: trojan
   server: ja304.magiclampcloud.cn
@@ -20,33 +20,7 @@ proxies:
   password: 06cf12a7fab279375e55e2f0cfdef381
   udp: true
   tls: true
-  _delay: 105
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇮🇹 意大利 | ITA 7'
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  _delay: 764
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  network: tcp
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  _delay: 753
+  _delay: 97
 - name: '[looomix] Vless-2308'
   type: vless
   server: anycast-download.msemse.ru
@@ -60,7 +34,7 @@ proxies:
   reality-opts:
     public-key: HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY
     short-id: 089727d3
-  _delay: 1085
+  _delay: 1251
 proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
@@ -70,16 +44,12 @@ proxy-groups:
   proxies:
   - '[looomix] Trojan-022'
   - '[looomix] 🇨🇳 CN-Trojan-019'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
   - '[looomix] Vless-2308'
 - name: 🚇 节点选择
   type: select
   proxies:
   - '[looomix] Trojan-022'
   - '[looomix] 🇨🇳 CN-Trojan-019'
-  - '[ermaozi] 🇮🇹 意大利 | ITA #10'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 7'
   - '[looomix] Vless-2308'
 rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
