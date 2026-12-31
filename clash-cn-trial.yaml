@@ -13,20 +13,6 @@ proxies:
   servername: tyy129.magiclampcloud.com
   skip-cert-verify: true
   _delay: 93
-- name: '[looomix] Vless-2308'
-  type: vless
-  server: anycast-download.msemse.ru
-  port: 9443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: anycast-download.msemse.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY
-    short-id: 089727d3
-  _delay: 3000
 proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
@@ -35,12 +21,10 @@ proxy-groups:
   tolerance: 50
   proxies:
   - '[looomix] Trojan-022'
-  - '[looomix] Vless-2308'
 - name: 🚇 节点选择
   type: select
   proxies:
   - '[looomix] Trojan-022'
-  - '[looomix] Vless-2308'
 rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
