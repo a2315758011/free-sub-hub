@@ -12,15 +12,7 @@ proxies:
   tls: true
   servername: tyy129.magiclampcloud.com
   skip-cert-verify: true
-  _delay: 83
-- name: '[looomix] 🇨🇳 CN-Trojan-019'
-  type: trojan
-  server: ja304.magiclampcloud.cn
-  port: 59443
-  password: 06cf12a7fab279375e55e2f0cfdef381
-  udp: true
-  tls: true
-  _delay: 98
+  _delay: 93
 - name: '[looomix] Vless-2308'
   type: vless
   server: anycast-download.msemse.ru
@@ -34,7 +26,7 @@ proxies:
   reality-opts:
     public-key: HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY
     short-id: 089727d3
-  _delay: 1134
+  _delay: 3000
 proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
@@ -43,13 +35,11 @@ proxy-groups:
   tolerance: 50
   proxies:
   - '[looomix] Trojan-022'
-  - '[looomix] 🇨🇳 CN-Trojan-019'
   - '[looomix] Vless-2308'
 - name: 🚇 节点选择
   type: select
   proxies:
   - '[looomix] Trojan-022'
-  - '[looomix] 🇨🇳 CN-Trojan-019'
   - '[looomix] Vless-2308'
 rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
