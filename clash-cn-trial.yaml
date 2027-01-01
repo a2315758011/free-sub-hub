@@ -12,7 +12,7 @@ proxies:
   tls: true
   servername: tyy129.magiclampcloud.com
   skip-cert-verify: true
-  _delay: 113
+  _delay: 107
 proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
